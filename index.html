@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Free &amp; Open-Source Tools for Indie Creators &amp; Developers — IndieStack Directory</title>
+<meta name="description" content="Browse and filter 48 curated free &amp; open-source tools across game dev, audio production, graphics &amp; UI design, local AI, free static hosting, and productivity." />
+<link rel="canonical" href="https://obsidiangrid.github.io/indiestack-directory/" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="theme-color" content="#070b14" />
+<meta property="og:title" content="Free &amp; Open-Source Tools for Indie Creators &amp; Developers — IndieStack Directory" />
+<meta property="og:description" content="Browse and filter 48 curated free &amp; open-source tools across game dev, audio production, graphics &amp; UI design, local AI, free static hosting, and productivity." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://obsidiangrid.github.io/indiestack-directory/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "IndieStack Directory — Free & Open-Source Tools for Indie Builders", "url": "https://obsidiangrid.github.io/indiestack-directory/", "description": "Curated directory of 48 free and open-source tools across game dev, audio, graphics, local AI, static hosting, and productivity.", "numberOfItems": 48}</script>
+<style>
+:root {
+  --bg: #070b14;
+  --bg-alt: #0b1120;
+  --surface: #111827;
+  --surface-hover: #172033;
+  --surface-2: #0d1424;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.30);
+  --text: #e2e8f0;
+  --text-strong: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #818cf8;
+  --oss-bg: rgba(34, 197, 94, 0.12);
+  --oss-border: rgba(34, 197, 94, 0.36);
+  --oss-text: #86efac;
+  --free-bg: rgba(56, 189, 248, 0.12);
+  --free-border: rgba(56, 189, 248, 0.36);
+  --free-text: #7dd3fc;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(circle at 18% 0%, rgba(56, 189, 248, 0.11), transparent 42%),
+              radial-gradient(circle at 85% 8%, rgba(129, 140, 248, 0.12), transparent 40%),
+              var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 24px 20px 68px; }
+
+/* Header & Navigation */
+.topbar {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 28px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 1.18rem; color: var(--text-strong); letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+.brand-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, #0284c7, #6366f1);
+  color: #fff; font-size: 0.85rem; font-weight: 800;
+}
+.brand span { color: var(--accent); }
+.nav-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.nav-pill {
+  font-size: 0.78rem; padding: 5px 11px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  transition: border-color 0.15s, background 0.15s;
+}
+.nav-pill:hover { border-color: var(--accent); background: var(--surface-hover); text-decoration: none; }
+.nav-pill.active {
+  background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.45); color: #bae6fd;
+}
+
+/* Hero */
+.hero { margin-bottom: 26px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.04em; text-transform: uppercase; color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.10); border: 1px solid rgba(56, 189, 248, 0.28);
+  padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+}
+h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -0.03em;
+  color: var(--text-strong); line-height: 1.18; margin-bottom: 12px;
+}
+.lead { color: var(--muted); font-size: 1.02rem; max-width: 780px; margin-bottom: 18px; }
+.stats-bar {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 12px; margin-bottom: 24px;
+}
+.stat-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 16px;
+}
+.stat-box small { display: block; color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.stat-box strong { font-size: 1.32rem; color: var(--text-strong); font-weight: 800; }
+
+/* Search & Filter Controls */
+.controls {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 18px; margin-bottom: 24px; display: flex; flex-direction: column; gap: 14px;
+}
+.search-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.search-wrap { position: relative; flex: 1 1 300px; }
+.search-input {
+  width: 100%; background: var(--bg-alt); color: var(--text-strong);
+  border: 1px solid var(--border-strong); border-radius: 10px;
+  padding: 11px 44px 11px 14px; font-size: 0.94rem; outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16); }
+.kbd-hint {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  font-size: 0.72rem; color: var(--muted); border: 1px solid var(--border-strong);
+  border-radius: 5px; padding: 1px 6px; font-family: ui-monospace, Consolas, monospace;
+  pointer-events: none;
+}
+.filter-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.filter-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-right: 2px; }
+.tab-btn, .license-btn, .reset-btn {
+  background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 999px; padding: 6px 13px; font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; transition: all 0.14s ease;
+}
+.tab-btn:hover, .license-btn:hover, .reset-btn:hover {
+  border-color: var(--accent); color: var(--text-strong);
+}
+.tab-btn.active {
+  background: linear-gradient(135deg, #0284c7, #4f46e5); color: #fff; border-color: transparent;
+}
+.license-btn.active {
+  background: rgba(34, 197, 94, 0.18); border-color: rgba(34, 197, 94, 0.55); color: #bbf7d0;
+}
+.license-btn[data-tier="Free Tier"].active {
+  background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.55); color: #bae6fd;
+}
+.results-meta {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  gap: 10px; font-size: 0.85rem; color: var(--muted); margin-bottom: 16px;
+}
+
+/* Tool Cards Grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+.tool-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 18px; display: flex; flex-direction: column; gap: 11px;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.tool-card:hover {
+  transform: translateY(-2px); border-color: var(--border-strong); background: var(--surface-hover);
+}
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.tool-title { font-size: 1.08rem; font-weight: 700; color: var(--text-strong); line-height: 1.25; }
+.tool-cat { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin-bottom: 2px; display: block; }
+.badge {
+  font-size: 0.71rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+}
+.badge-oss { background: var(--oss-bg); border: 1px solid var(--oss-border); color: var(--oss-text); }
+.badge-free { background: var(--free-bg); border: 1px solid var(--free-border); color: var(--free-text); }
+.tool-desc { font-size: 0.88rem; color: var(--muted); flex-grow: 1; }
+.tool-best { font-size: 0.81rem; color: #cbd5e1; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+.tool-best strong { color: var(--text-strong); }
+.meta-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip {
+  font-size: 0.71rem; padding: 2px 8px; border-radius: 6px;
+  background: var(--bg-alt); border: 1px solid var(--border); color: #cbd5e1;
+}
+.card-foot {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding-top: 10px; border-top: 1px solid var(--border); margin-top: 2px;
+}
+.license-text { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+.visit-btn {
+  font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 8px;
+  background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: #bae6fd;
+}
+.visit-btn:hover { background: rgba(56, 189, 248, 0.24); text-decoration: none; }
+
+/* Category Directory Strip */
+.section-title { font-size: 1.25rem; font-weight: 800; color: var(--text-strong); margin: 36px 0 14px; letter-spacing: -0.02em; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+.cat-card {
+  display: block; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 13px; padding: 16px; color: inherit; transition: border-color 0.15s, transform 0.15s;
+}
+.cat-card:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
+.cat-card h3 { font-size: 1rem; color: var(--text-strong); margin-bottom: 5px; }
+.cat-card p { font-size: 0.83rem; color: var(--muted); margin-bottom: 10px; }
+.cat-card .cat-meta { font-size: 0.77rem; font-weight: 700; color: var(--accent); }
+
+/* Comparison Table (Category Pages) */
+.table-wrap {
+  width: 100%; overflow-x: auto; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px; margin-bottom: 28px;
+}
+table { width: 100%; border-collapse: collapse; min-width: 780px; }
+thead th {
+  text-align: left; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--muted); background: var(--bg-alt); padding: 12px 14px; border-bottom: 1px solid var(--border);
+}
+tbody td {
+  padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.86rem; vertical-align: top;
+}
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: rgba(56, 189, 248, 0.04); }
+.empty-state {
+  text-align: center; padding: 40px 20px; background: var(--surface);
+  border: 1px dashed var(--border-strong); border-radius: 14px; color: var(--muted);
+}
+.breadcrumb { font-size: 0.83rem; color: var(--muted); margin-bottom: 14px; }
+
+/* Footer */
+footer {
+  margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--border);
+  font-size: 0.82rem; color: var(--muted); display: flex; flex-direction: column; gap: 8px;
+}
+.disclosure-box {
+  background: rgba(129, 140, 248, 0.08); border: 1px solid rgba(129, 140, 248, 0.25);
+  border-radius: 10px; padding: 12px 14px; color: #cbd5e1; font-size: 0.8rem;
+}
+.disclosure-box strong { color: var(--text-strong); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">IS</span>
+      IndieStack<span>Directory</span>
+    </a>
+    <nav class="nav-links" aria-label="Directory categories">
+      <a class="nav-pill active" href="index.html">All Tools</a><a class="nav-pill" href="categories/game-dev.html">Game Dev</a><a class="nav-pill" href="categories/audio-tools.html">Audio &amp; Music</a><a class="nav-pill" href="categories/graphics-3d.html">Graphics &amp; UI</a><a class="nav-pill" href="categories/local-ai.html">Local AI</a><a class="nav-pill" href="categories/free-hosting.html">Hosting &amp; Infra</a><a class="nav-pill" href="categories/productivity.html">Productivity</a>
+    </nav>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <span class="eyebrow">Zero-Cost Creator &amp; Developer Stack &middot; 100% Static &amp; Fast</span>
+  <h1>Curated Free &amp; Open-Source Tools for Indie Builders</h1>
+  <p class="lead">
+    Discover 48 vetted free and open-source engines, DAWs, design suites, local AI runners, static hosts,
+    and local-first writing tools. Instant client-side search with zero signups and zero clutter.
+  </p>
+  <div class="stats-bar">
+    <div class="stat-box"><small>Curated Tools</small><strong>48</strong></div>
+    <div class="stat-box"><small>100% Open Source</small><strong>39</strong></div>
+    <div class="stat-box"><small>Generous Free Tiers</small><strong>9</strong></div>
+    <div class="stat-box"><small>Offline / Local-First</small><strong>40</strong></div>
+  </div>
+</section>
+
+<section class="controls" aria-label="Search and filter tools">
+  <div class="search-row">
+    <div class="search-wrap">
+      <input id="searchInput" class="search-input" type="search"
+             placeholder="Search tools, licenses, platforms, or tags (e.g. Rust, DAW, SVG, GGUF, SQLite)..."
+             autocomplete="off" aria-label="Search tools" />
+      <span class="kbd-hint">/</span>
+    </div>
+    <button type="button" id="resetBtn" class="reset-btn">Reset Filters</button>
+  </div>
+
+  <div class="filter-group" role="tablist" aria-label="Filter by category">
+    <span class="filter-label">Category:</span>
+    <button type="button" class="tab-btn active" data-cat="all">All (48)</button><button type="button" class="tab-btn" data-cat="game-dev">Game Dev (8)</button><button type="button" class="tab-btn" data-cat="audio-tools">Audio &amp; Music (8)</button><button type="button" class="tab-btn" data-cat="graphics-3d">Graphics &amp; UI (8)</button><button type="button" class="tab-btn" data-cat="local-ai">Local AI (8)</button><button type="button" class="tab-btn" data-cat="free-hosting">Hosting &amp; Infra (8)</button><button type="button" class="tab-btn" data-cat="productivity">Productivity (8)</button>
+  </div>
+
+  <div class="filter-group" role="group" aria-label="Filter by pricing or license">
+    <span class="filter-label">License / Pricing:</span>
+    <button type="button" class="license-btn active" data-tier="all">All Licenses (48)</button>
+    <button type="button" class="license-btn" data-tier="100% Open Source">100% Open Source (39)</button>
+    <button type="button" class="license-btn" data-tier="Free Tier">Free Tier (9)</button>
+  </div>
+</section>
+
+<div class="results-meta">
+  <span id="resultCount">Showing 48 of 48 tools</span>
+  <span>Tip: Press <kbd>/</kbd> to search &middot; Click any category page below for side-by-side comparison tables.</span>
+</div>
+
+<section id="toolGrid" class="grid" aria-live="polite">
+  <article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="godot engine game dev engines &amp; frameworks game dev mit 100% open source feature-packed, cross-platform 2d &amp; 3d game engine with zero royalties. 2d &amp; 3d indie games using gdscript, c#, or gdextension windows macos linux web 2d 3d gdscript csharp engine cross-platform">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">Godot Engine</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Feature-packed, cross-platform 2D &amp; 3D game engine with zero royalties.</p>
+  <div class="tool-best"><strong>Best for:</strong> 2D &amp; 3D indie games using GDScript, C#, or GDExtension</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://godotengine.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="bevy engine game dev engines &amp; frameworks game dev mit / apache-2.0 100% open source refreshingly simple data-driven game engine built in rust around ecs. high-performance rust games &amp; modular entity-component-system architecture windows macos linux web rust ecs 2d 3d wasm engine">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">Bevy Engine</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Refreshingly simple data-driven game engine built in Rust around ECS.</p>
+  <div class="tool-best"><strong>Best for:</strong> High-performance Rust games &amp; modular Entity-Component-System architecture</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT / Apache-2.0</span>
+    <a class="visit-btn" href="https://bevyengine.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="phaser game dev engines &amp; frameworks game dev mit 100% open source fast, mature html5 canvas and webgl framework for desktop and mobile browsers. instant-play javascript &amp; typescript browser games web html5 webgl javascript typescript 2d browser">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">Phaser</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Fast, mature HTML5 Canvas and WebGL framework for desktop and mobile browsers.</p>
+  <div class="tool-best"><strong>Best for:</strong> Instant-play JavaScript &amp; TypeScript browser games</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://phaser.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="löve (love2d) game dev engines &amp; frameworks game dev zlib 100% open source lightweight, code-first 2d game framework powered by luajit. rapid 2d prototyping, game jams &amp; crisp pixel-art projects windows macos linux mobile lua luajit 2d framework lightweight indie">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">LÖVE (Love2D)</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Lightweight, code-first 2D game framework powered by LuaJIT.</p>
+  <div class="tool-best"><strong>Best for:</strong> Rapid 2D prototyping, game jams &amp; crisp pixel-art projects</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">zlib</span>
+    <a class="visit-btn" href="https://love2d.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="blender game dev engines &amp; frameworks game dev gplv3 100% open source industry-grade 3d creation suite for modeling, sculpting, rigging, pbr &amp; animation. 3d game assets, character animation, shaders &amp; gltf/fbx pipelines windows macos linux 3d modeling animation pbr gltf sculpting">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">Blender</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Industry-grade 3D creation suite for modeling, sculpting, rigging, PBR &amp; animation.</p>
+  <div class="tool-best"><strong>Best for:</strong> 3D game assets, character animation, shaders &amp; glTF/FBX pipelines</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://www.blender.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="gdevelop game dev engines &amp; frameworks game dev mit (core) 100% open source visual event-based 2d and 3d game creator with optional javascript extensions. fast visual prototyping &amp; accessible no-code/low-code game creation windows macos linux web no-code visual-scripting 2d 3d javascript html5">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">GDevelop</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Visual event-based 2D and 3D game creator with optional JavaScript extensions.</p>
+  <div class="tool-best"><strong>Best for:</strong> Fast visual prototyping &amp; accessible no-code/low-code game creation</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT (Core)</span>
+    <a class="visit-btn" href="https://gdevelop.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="100% Open Source" data-search="tiled map editor game dev engines &amp; frameworks game dev gplv2 100% open source flexible level editor supporting orthogonal, isometric, and hexagonal tilemaps. 2d rpg, platformer &amp; strategy level design exported to json/tmx windows macos linux tilemap level-editor 2d json rpg platformer">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">Tiled Map Editor</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Flexible level editor supporting orthogonal, isometric, and hexagonal tilemaps.</p>
+  <div class="tool-best"><strong>Best for:</strong> 2D RPG, platformer &amp; strategy level design exported to JSON/TMX</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv2</span>
+    <a class="visit-btn" href="https://www.mapeditor.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="game-dev" data-tier="Free Tier" data-search="defold game dev engines &amp; frameworks game dev defold license free tier source-available lua game engine engineered for tiny html5 and mobile builds. ultra-lightweight webgl, ios, android &amp; console 2d/3d releases windows macos linux web lua html5 mobile webgl source-available engine">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Game Dev Engines &amp; Frameworks</span>
+      <h3 class="tool-title">Defold</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Source-available Lua game engine engineered for tiny HTML5 and mobile builds.</p>
+  <div class="tool-best"><strong>Best for:</strong> Ultra-lightweight WebGL, iOS, Android &amp; console 2D/3D releases</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Defold License</span>
+    <a class="visit-btn" href="https://defold.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="audacity audio &amp; music production audio &amp; music gplv3 100% open source ubiquitous cross-platform multitrack audio recorder and waveform editor. voiceovers, podcast cleanup, batch sfx trimming &amp; spectral inspection windows macos linux audio-editor recording podcast sfx wav vst">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">Audacity</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Ubiquitous cross-platform multitrack audio recorder and waveform editor.</p>
+  <div class="tool-best"><strong>Best for:</strong> Voiceovers, podcast cleanup, batch SFX trimming &amp; spectral inspection</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://www.audacityteam.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="ardour audio &amp; music production audio &amp; music gplv2+ 100% open source full-featured digital audio workstation for multitrack recording, midi &amp; mixing. studio-grade mixing, mastering, film scoring &amp; linux/desktop daw workflows windows macos linux daw mixing mastering midi recording lv2">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">Ardour</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Full-featured digital audio workstation for multitrack recording, MIDI &amp; mixing.</p>
+  <div class="tool-best"><strong>Best for:</strong> Studio-grade mixing, mastering, film scoring &amp; Linux/desktop DAW workflows</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv2+</span>
+    <a class="visit-btn" href="https://ardour.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="lmms audio &amp; music production audio &amp; music gplv2 100% open source pattern-oriented music production workstation with built-in synths and samplers. electronic beatmaking, chiptune loops &amp; indie game soundtrack composition windows macos linux daw beats sequencer chiptune midi synthesizer">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">LMMS</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Pattern-oriented music production workstation with built-in synths and samplers.</p>
+  <div class="tool-best"><strong>Best for:</strong> Electronic beatmaking, chiptune loops &amp; indie game soundtrack composition</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv2</span>
+    <a class="visit-btn" href="https://lmms.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="vital audio &amp; music production audio &amp; music gplv3 100% open source spectral-warping wavetable synthesizer with animated real-time modulation feedback. modern sound design, synth leads, ambient pads &amp; basses (vst3/au/lv2) windows macos linux synth wavetable vst3 sound-design plugin modulation">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">Vital</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Spectral-warping wavetable synthesizer with animated real-time modulation feedback.</p>
+  <div class="tool-best"><strong>Best for:</strong> Modern sound design, synth leads, ambient pads &amp; basses (VST3/AU/LV2)</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://vital.audio" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="tenacity audio &amp; music production audio &amp; music gplv2+ 100% open source community-driven, privacy-respecting multitrack audio editor forked from audacity. zero-telemetry offline audio recording, slicing &amp; format conversion windows macos linux audio-editor privacy offline recording sfx open-source">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">Tenacity</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Community-driven, privacy-respecting multitrack audio editor forked from Audacity.</p>
+  <div class="tool-best"><strong>Best for:</strong> Zero-telemetry offline audio recording, slicing &amp; format conversion</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv2+</span>
+    <a class="visit-btn" href="https://tenacityaudio.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="surge xt audio &amp; music production audio &amp; music gplv3 100% open source deep hybrid synthesizer featuring 12 oscillator algorithms, mpe &amp; rich fx racks. complex procedural sound design, cinematic textures &amp; microtonal music windows macos linux synth hybrid mpe vst3 clap sound-design">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">Surge XT</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Deep hybrid synthesizer featuring 12 oscillator algorithms, MPE &amp; rich FX racks.</p>
+  <div class="tool-best"><strong>Best for:</strong> Complex procedural sound design, cinematic textures &amp; microtonal music</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://surge-synthesizer.github.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="musescore studio audio &amp; music production audio &amp; music gplv3 100% open source professional music notation &amp; engraving app with expressive orchestral playback. sheet music engraving, orchestral mockups &amp; musicxml/midi composition windows macos linux notation sheet-music orchestral midi musicxml composition">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">MuseScore Studio</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Professional music notation &amp; engraving app with expressive orchestral playback.</p>
+  <div class="tool-best"><strong>Best for:</strong> Sheet music engraving, orchestral mockups &amp; MusicXML/MIDI composition</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://musescore.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="audio-tools" data-tier="100% Open Source" data-search="cardinal audio &amp; music production audio &amp; music gplv3 100% open source self-contained open-source eurorack modular synthesizer plugin and standalone rack. generative modular patches, experimental foley &amp; cv-driven ambient rigs windows macos linux modular eurorack synth generative vst3 clap">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Audio &amp; Music Production</span>
+      <h3 class="tool-title">Cardinal</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Self-contained open-source Eurorack modular synthesizer plugin and standalone rack.</p>
+  <div class="tool-best"><strong>Best for:</strong> Generative modular patches, experimental Foley &amp; CV-driven ambient rigs</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://github.com/DISTRHO/Cardinal" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="gimp graphics, 3d &amp; ui design graphics &amp; ui gplv3 100% open source extensible raster image editor for photo retouching, compositing &amp; texture work. layer-based image manipulation, batch scripting &amp; game sprite editing windows macos linux raster photo-editing textures sprites layers plugins">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">GIMP</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Extensible raster image editor for photo retouching, compositing &amp; texture work.</p>
+  <div class="tool-best"><strong>Best for:</strong> Layer-based image manipulation, batch scripting &amp; game sprite editing</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://www.gimp.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="inkscape graphics, 3d &amp; ui design graphics &amp; ui gplv3 100% open source native-svg vector graphics editor for scalable icons, logos, diagrams &amp; print art. precision bézier vector design, svg icons &amp; print-ready typography windows macos linux vector svg logo-design icons illustration print">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">Inkscape</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Native-SVG vector graphics editor for scalable icons, logos, diagrams &amp; print art.</p>
+  <div class="tool-best"><strong>Best for:</strong> Precision Bézier vector design, SVG icons &amp; print-ready typography</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://inkscape.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="krita graphics, 3d &amp; ui design graphics &amp; ui gplv3 100% open source artist-built digital painting studio with brush engines, wrap-around &amp; 2d animation. concept art, comics, seamless game textures &amp; frame-by-frame animation windows macos linux android painting illustration 2d-animation brushes textures comics">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">Krita</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Artist-built digital painting studio with brush engines, wrap-around &amp; 2D animation.</p>
+  <div class="tool-best"><strong>Best for:</strong> Concept art, comics, seamless game textures &amp; frame-by-frame animation</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Android</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://krita.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="penpot graphics, 3d &amp; ui design graphics &amp; ui mpl-2.0 100% open source open-standards collaborative ui/ux design &amp; prototyping platform built on svg and css. design systems, css grid/flexbox prototypes &amp; developer handoff web self-hosted ui ux prototyping svg css design-systems">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">Penpot</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-standards collaborative UI/UX design &amp; prototyping platform built on SVG and CSS.</p>
+  <div class="tool-best"><strong>Best for:</strong> Design systems, CSS Grid/Flexbox prototypes &amp; developer handoff</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Self-Host</span></div>
+  <div class="card-foot">
+    <span class="license-text">MPL-2.0</span>
+    <a class="visit-btn" href="https://penpot.app" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="darktable graphics, 3d &amp; ui design graphics &amp; ui gplv3 100% open source non-destructive raw photography workflow app and virtual lighttable/darkroom. scene-referred raw color grading, lens correction &amp; photo catalog management windows macos linux raw photography color-grading lighttable non-destructive">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">Darktable</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Non-destructive RAW photography workflow app and virtual lighttable/darkroom.</p>
+  <div class="tool-best"><strong>Best for:</strong> Scene-referred RAW color grading, lens correction &amp; photo catalog management</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://www.darktable.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="Free Tier" data-search="photopea graphics, 3d &amp; ui design graphics &amp; ui free ad-supported web free tier zero-install browser raster and vector editor supporting psd, xcf, sketch &amp; xd files. instant psd mockup editing, smart objects &amp; quick browser graphic fixes web psd browser raster vector mockups web-app">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">Photopea</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Zero-install browser raster and vector editor supporting PSD, XCF, Sketch &amp; XD files.</p>
+  <div class="tool-best"><strong>Best for:</strong> Instant PSD mockup editing, smart objects &amp; quick browser graphic fixes</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Offline: Partial</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Ad-Supported Web</span>
+    <a class="visit-btn" href="https://www.photopea.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="freecad graphics, 3d &amp; ui design graphics &amp; ui lgplv2+ 100% open source parametric 3d cad modeler for mechanical assemblies, hardware &amp; 3d printing. precision engineering parts, stl/step exports &amp; python-scripted cad windows macos linux cad 3d-printing parametric step stl engineering">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">FreeCAD</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Parametric 3D CAD modeler for mechanical assemblies, hardware &amp; 3D printing.</p>
+  <div class="tool-best"><strong>Best for:</strong> Precision engineering parts, STL/STEP exports &amp; Python-scripted CAD</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">LGPLv2+</span>
+    <a class="visit-btn" href="https://www.freecad.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="graphics-3d" data-tier="100% Open Source" data-search="rawtherapee graphics, 3d &amp; ui design graphics &amp; ui gplv3 100% open source high-precision cross-platform raw photo processor with haldclut film simulations. fine-grained demosaicing, noise reduction &amp; batch raw image exports windows macos linux raw photography lut demosaicing batch-processing">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Graphics, 3D &amp; UI Design</span>
+      <h3 class="tool-title">RawTherapee</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">High-precision cross-platform RAW photo processor with HaldCLUT film simulations.</p>
+  <div class="tool-best"><strong>Best for:</strong> Fine-grained demosaicing, noise reduction &amp; batch RAW image exports</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://www.rawtherapee.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="ollama local ai &amp; creative ml local ai mit 100% open source simple cli and local server for pulling and running open-weights llms offline. one-command local llms &amp; drop-in openai-compatible local rest api windows macos linux llm local-ai api cli gguf offline">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">Ollama</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Simple CLI and local server for pulling and running open-weights LLMs offline.</p>
+  <div class="tool-best"><strong>Best for:</strong> One-command local LLMs &amp; drop-in OpenAI-compatible local REST API</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://ollama.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="comfyui local ai &amp; creative ml local ai gplv3 100% open source modular node-graph engine for reproducible local diffusion image, audio &amp; video pipelines. memory-efficient custom stable diffusion, flux &amp; controlnet node workflows windows macos linux diffusion node-graph image-gen flux controlnet workflows">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">ComfyUI</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Modular node-graph engine for reproducible local diffusion image, audio &amp; video pipelines.</p>
+  <div class="tool-best"><strong>Best for:</strong> Memory-efficient custom Stable Diffusion, Flux &amp; ControlNet node workflows</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">GPLv3</span>
+    <a class="visit-btn" href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="stable diffusion webui (a1111) local ai &amp; creative ml local ai agplv3 100% open source widely adopted gradio web interface for local stable diffusion generation and inpainting. classic txt2img, img2img, inpainting &amp; community extension plugins windows macos linux stable-diffusion gradio inpainting extensions image-gen">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">Stable Diffusion WebUI (A1111)</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Widely adopted Gradio web interface for local Stable Diffusion generation and inpainting.</p>
+  <div class="tool-best"><strong>Best for:</strong> Classic txt2img, img2img, inpainting &amp; community extension plugins</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="whisper.cpp local ai &amp; creative ml local ai mit 100% open source dependency-free c/c++ port of openai whisper for ultra-fast offline transcription. local audio-to-text, srt/vtt captions &amp; low-ram cpu or gpu speech recognition windows macos linux mobile speech-to-text transcription subtitles cpp ggml offline">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">Whisper.cpp</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Dependency-free C/C++ port of OpenAI Whisper for ultra-fast offline transcription.</p>
+  <div class="tool-best"><strong>Best for:</strong> Local audio-to-text, SRT/VTT captions &amp; low-RAM CPU or GPU speech recognition</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="Free Tier" data-search="lm studio local ai &amp; creative ml local ai free personal &amp; work free tier polished desktop app for discovering, quantizing, chatting &amp; serving gguf/mlx models. zero-cli local llm chat, document context &amp; local openai-compatible server windows macos linux llm desktop-gui gguf mlx chat local-server">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">LM Studio</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Polished desktop app for discovering, quantizing, chatting &amp; serving GGUF/MLX models.</p>
+  <div class="tool-best"><strong>Best for:</strong> Zero-CLI local LLM chat, document context &amp; local OpenAI-compatible server</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Personal &amp; Work</span>
+    <a class="visit-btn" href="https://lmstudio.ai" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="llama.cpp local ai &amp; creative ml local ai mit 100% open source high-efficiency c/c++ llm inference engine supporting cpu, cuda, vulkan &amp; apple metal. quantized gguf inference, embedded ai tools &amp; maximum hardware portability windows macos linux llm cpp gguf cuda vulkan metal">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">llama.cpp</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">High-efficiency C/C++ LLM inference engine supporting CPU, CUDA, Vulkan &amp; Apple Metal.</p>
+  <div class="tool-best"><strong>Best for:</strong> Quantized GGUF inference, embedded AI tools &amp; maximum hardware portability</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="open webui local ai &amp; creative ml local ai open webui license 100% open source extensible self-hosted web chat interface for ollama and openai-compatible local models. multi-model chat ui, local document rag &amp; private team ai workspaces web self-hosted chat-ui ollama rag docker self-hosted llm">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">Open WebUI</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Extensible self-hosted web chat interface for Ollama and OpenAI-compatible local models.</p>
+  <div class="tool-best"><strong>Best for:</strong> Multi-model chat UI, local document RAG &amp; private team AI workspaces</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Open WebUI License</span>
+    <a class="visit-btn" href="https://openwebui.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="local-ai" data-tier="100% Open Source" data-search="koboldcpp local ai &amp; creative ml local ai agplv3 100% open source single-executable local ai runner for text generation, story writing &amp; multimodal apis. zero-install portable gguf inference, creative fiction &amp; lightweight web ui windows macos linux llm portable gguf writing api single-binary">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Local AI &amp; Creative ML</span>
+      <h3 class="tool-title">KoboldCpp</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Single-executable local AI runner for text generation, story writing &amp; multimodal APIs.</p>
+  <div class="tool-best"><strong>Best for:</strong> Zero-install portable GGUF inference, creative fiction &amp; lightweight web UI</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://github.com/LostRuins/koboldcpp" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="cloudflare pages free static hosting &amp; dev infra hosting &amp; infra free cloud tier free tier global jamstack &amp; static site host with unlimited bandwidth, free https &amp; drag-and-drop deploys. high-traffic static sites, documentation &amp; edge workers functions at $0/mo web edge cdn static-hosting cdn edge https jamstack serverless">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">Cloudflare Pages</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Global Jamstack &amp; static site host with unlimited bandwidth, free HTTPS &amp; drag-and-drop deploys.</p>
+  <div class="tool-best"><strong>Best for:</strong> High-traffic static sites, documentation &amp; edge Workers functions at $0/mo</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Edge CDN</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Cloud Tier</span>
+    <a class="visit-btn" href="https://pages.cloudflare.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="github pages free static hosting &amp; dev infra hosting &amp; infra free cloud tier free tier zero-cost static website hosting published directly from public github repositories. open-source project docs, portfolios &amp; automated github actions builds web git static-hosting git github-actions docs custom-domain">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">GitHub Pages</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Zero-cost static website hosting published directly from public GitHub repositories.</p>
+  <div class="tool-best"><strong>Best for:</strong> Open-source project docs, portfolios &amp; automated GitHub Actions builds</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Git</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Cloud Tier</span>
+    <a class="visit-btn" href="https://pages.github.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="netlify free free static hosting &amp; dev infra hosting &amp; infra free starter tier free tier developer-friendly static hosting with atomic deploys, pr previews &amp; built-in forms. instant branch deploy previews, static web utilities &amp; serverless functions web edge cdn static-hosting deploy-previews forms cdn jamstack">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">Netlify Free</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Developer-friendly static hosting with atomic deploys, PR previews &amp; built-in forms.</p>
+  <div class="tool-best"><strong>Best for:</strong> Instant branch deploy previews, static web utilities &amp; serverless functions</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Edge CDN</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Starter Tier</span>
+    <a class="visit-btn" href="https://www.netlify.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="supabase free free static hosting &amp; dev infra hosting &amp; infra apache-2.0 / free cloud free tier open-source postgres developer platform with auth, instant rest apis, realtime &amp; storage. full-stack indie apps needing postgres + authentication without boilerplate web self-hosted postgres auth database baas realtime self-hosted">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">Supabase Free</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Open-source Postgres developer platform with Auth, instant REST APIs, Realtime &amp; Storage.</p>
+  <div class="tool-best"><strong>Best for:</strong> Full-stack indie apps needing Postgres + authentication without boilerplate</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Self-Host</span></div>
+  <div class="card-foot">
+    <span class="license-text">Apache-2.0 / Free Cloud</span>
+    <a class="visit-btn" href="https://supabase.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="100% Open Source" data-search="sqlite free static hosting &amp; dev infra hosting &amp; infra public domain 100% open source battle-tested, zero-configuration single-file relational sql database library. embedded desktop/mobile storage, local-first apps &amp; fast read-heavy web services windows macos linux mobile sql database embedded local-first public-domain zero-config">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">SQLite</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Battle-tested, zero-configuration single-file relational SQL database library.</p>
+  <div class="tool-best"><strong>Best for:</strong> Embedded desktop/mobile storage, local-first apps &amp; fast read-heavy web services</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Public Domain</span>
+    <a class="visit-btn" href="https://www.sqlite.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="100% Open Source" data-search="pocketbase free static hosting &amp; dev infra hosting &amp; infra mit 100% open source open-source backend in one go binary combining embedded sqlite, realtime api &amp; admin ui. lean indie saas backends, prototypes &amp; self-hosted apps with minimal ram windows macos linux backend go sqlite realtime auth single-binary">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">PocketBase</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-source backend in one Go binary combining embedded SQLite, realtime API &amp; admin UI.</p>
+  <div class="tool-best"><strong>Best for:</strong> Lean indie SaaS backends, prototypes &amp; self-hosted apps with minimal RAM</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://pocketbase.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="100% Open Source" data-search="coolify free static hosting &amp; dev infra hosting &amp; infra apache-2.0 100% open source self-hostable paas control plane for deploying static sites, containers &amp; databases via git. running your own heroku/netlify-style deployment pipeline on any linux server linux self-hosted paas docker self-hosted devops git-deploy ssl">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">Coolify</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Self-hostable PaaS control plane for deploying static sites, containers &amp; databases via Git.</p>
+  <div class="tool-best"><strong>Best for:</strong> Running your own Heroku/Netlify-style deployment pipeline on any Linux server</div>
+  <div class="meta-row"><span class="chip">Linux</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Self-Host</span></div>
+  <div class="card-foot">
+    <span class="license-text">Apache-2.0</span>
+    <a class="visit-btn" href="https://coolify.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="render free free static hosting &amp; dev infra hosting &amp; infra free cloud tier free tier unified cloud host offering free global static sites and starter web services from git. simple static deployments &amp; hobby python/node api demos with automatic tls web cloud static-hosting cloud git-deploy tls web-services">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Free Static Hosting &amp; Dev Infra</span>
+      <h3 class="tool-title">Render Free</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Unified cloud host offering free global static sites and starter web services from Git.</p>
+  <div class="tool-best"><strong>Best for:</strong> Simple static deployments &amp; hobby Python/Node API demos with automatic TLS</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Cloud</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Cloud Tier</span>
+    <a class="visit-btn" href="https://render.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="Free Tier" data-search="obsidian productivity &amp; writing productivity free personal &amp; commercial free tier private, local-first markdown knowledge base with wikilinks, graph view &amp; canvas. personal wikis, game design docs &amp; long-term notes stored as plain .md files windows macos linux mobile markdown notes pkm local-first graph plugins">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">Obsidian</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Private, local-first Markdown knowledge base with wikilinks, graph view &amp; Canvas.</p>
+  <div class="tool-best"><strong>Best for:</strong> Personal wikis, game design docs &amp; long-term notes stored as plain .md files</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Personal &amp; Commercial</span>
+    <a class="visit-btn" href="https://obsidian.md" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="logseq productivity &amp; writing productivity agplv3 100% open source open-source, local-first outliner and knowledge graph built on markdown &amp; org-mode. daily journals, bidirectional block references, pdf highlights &amp; spaced repetition windows macos linux mobile outliner markdown org-mode pkm local-first flashcards">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">Logseq</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-source, local-first outliner and knowledge graph built on Markdown &amp; Org-mode.</p>
+  <div class="tool-best"><strong>Best for:</strong> Daily journals, bidirectional block references, PDF highlights &amp; spaced repetition</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://logseq.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="libreoffice productivity &amp; writing productivity mpl-2.0 100% open source complete offline office suite with writer, calc, impress, draw &amp; clean pdf export. documents, financial spreadsheets, slide decks &amp; docx/xlsx compatibility windows macos linux office spreadsheets documents presentations pdf offline">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">LibreOffice</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Complete offline office suite with Writer, Calc, Impress, Draw &amp; clean PDF export.</p>
+  <div class="tool-best"><strong>Best for:</strong> Documents, financial spreadsheets, slide decks &amp; DOCX/XLSX compatibility</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MPL-2.0</span>
+    <a class="visit-btn" href="https://www.libreoffice.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="typst productivity &amp; writing productivity apache-2.0 100% open source modern markup-based typesetting system compiling publication-grade pdfs in milliseconds. technical documentation, ebooks, academic papers &amp; clean resumes without latex friction windows macos linux web typesetting pdf latex-alternative rust publishing writing">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">Typst</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Modern markup-based typesetting system compiling publication-grade PDFs in milliseconds.</p>
+  <div class="tool-best"><strong>Best for:</strong> Technical documentation, ebooks, academic papers &amp; clean resumes without LaTeX friction</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Apache-2.0</span>
+    <a class="visit-btn" href="https://typst.app" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="excalidraw productivity &amp; writing productivity mit 100% open source virtual collaborative whiteboard for sketching crisp hand-drawn style diagrams. system architecture diagrams, wireframes &amp; quick visual brainstorming web self-hosted whiteboard diagrams wireframes svg collaboration sketch">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">Excalidraw</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Virtual collaborative whiteboard for sketching crisp hand-drawn style diagrams.</p>
+  <div class="tool-best"><strong>Best for:</strong> System architecture diagrams, wireframes &amp; quick visual brainstorming</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://excalidraw.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="zotero productivity &amp; writing productivity agplv3 100% open source research assistant for collecting sources, annotating pdfs &amp; formatting citations. academic papers, technical research libraries &amp; bibtex/csl bibliographies windows macos linux mobile research citations bibtex pdf bibliography academic">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">Zotero</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Research assistant for collecting sources, annotating PDFs &amp; formatting citations.</p>
+  <div class="tool-best"><strong>Best for:</strong> Academic papers, technical research libraries &amp; BibTeX/CSL bibliographies</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://www.zotero.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="joplin productivity &amp; writing productivity agplv3 100% open source end-to-end encrypted markdown note-taking and to-do app with flexible cloud sync. encrypted notebooks, web clipping &amp; syncing across desktop and mobile windows macos linux mobile notes markdown encrypted sync web-clipper todo">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">Joplin</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">End-to-end encrypted Markdown note-taking and to-do app with flexible cloud sync.</p>
+  <div class="tool-best"><strong>Best for:</strong> Encrypted notebooks, web clipping &amp; syncing across desktop and mobile</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://joplinapp.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="appflowy productivity &amp; writing productivity agplv3 100% open source open-source local-first workspace combining wikis, databases, grids &amp; kanban boards. project planning, structured tables &amp; self-owned notion-style workspaces windows macos linux mobile workspace kanban databases wiki local-first flutter">
+  <div class="card-head">
+    <div>
+      <span class="tool-cat">Productivity &amp; Writing</span>
+      <h3 class="tool-title">AppFlowy</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-source local-first workspace combining wikis, databases, grids &amp; kanban boards.</p>
+  <div class="tool-best"><strong>Best for:</strong> Project planning, structured tables &amp; self-owned Notion-style workspaces</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://www.appflowy.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+</section>
+
+<div id="emptyState" class="empty-state" style="display:none;">
+  <p style="font-size:1rem;color:var(--text-strong);margin-bottom:6px;">No tools match your current filter.</p>
+  <p>Try clearing your search query or switching back to "All Licenses".</p>
+</div>
+
+<h2 class="section-title">Explore Dedicated Category Comparison Guides</h2>
+<section class="cat-grid">
+  <a class="cat-card" href="categories/game-dev.html"><h3>Game Dev Engines &amp; Frameworks</h3><p>Compare 8 genuine free &amp; open-source game engines, 2D/3D frameworks, tilemap editors, and 3D asset suites with zero royalties.</p><div class="cat-meta">8 tools &middot; 7 open source &middot; Comparison table &rarr;</div></a><a class="cat-card" href="categories/audio-tools.html"><h3>Audio &amp; Music Production</h3><p>Compare 8 free &amp; open-source digital audio workstations, wavetable synthesizers, modular racks, and multitrack sound editors.</p><div class="cat-meta">8 tools &middot; 8 open source &middot; Comparison table &rarr;</div></a><a class="cat-card" href="categories/graphics-3d.html"><h3>Graphics, 3D &amp; UI Design</h3><p>Compare 8 free &amp; open-source raster editors, vector illustration suites, digital painting apps, RAW darkrooms, CAD tools, and UI design platforms.</p><div class="cat-meta">8 tools &middot; 7 open source &middot; Comparison table &rarr;</div></a><a class="cat-card" href="categories/local-ai.html"><h3>Local AI &amp; Creative ML</h3><p>Compare 8 free &amp; open-source tools for running LLMs, node-based diffusion workflows, and offline speech-to-text privately on local hardware.</p><div class="cat-meta">8 tools &middot; 7 open source &middot; Comparison table &rarr;</div></a><a class="cat-card" href="categories/free-hosting.html"><h3>Free Static Hosting &amp; Dev Infra</h3><p>Compare 8 reliable free-tier static hosting platforms, embedded SQL databases, single-binary backends, and open-source PaaS tools.</p><div class="cat-meta">8 tools &middot; 3 open source &middot; Comparison table &rarr;</div></a><a class="cat-card" href="categories/productivity.html"><h3>Productivity &amp; Writing</h3><p>Compare 8 free &amp; open-source Markdown knowledge bases, office suites, modern typesetting engines, diagramming whiteboards, and citation managers.</p><div class="cat-meta">8 tools &middot; 7 open source &middot; Comparison table &rarr;</div></a>
+</section>
+
+<script>
+(function() {
+  const searchInput = document.getElementById('searchInput');
+  const cards = Array.from(document.querySelectorAll('#toolGrid .tool-card'));
+  const catButtons = Array.from(document.querySelectorAll('.tab-btn'));
+  const tierButtons = Array.from(document.querySelectorAll('.license-btn'));
+  const resultCount = document.getElementById('resultCount');
+  const emptyState = document.getElementById('emptyState');
+  const resetBtn = document.getElementById('resetBtn');
+
+  let activeCat = 'all';
+  let activeTier = 'all';
+
+  function applyFilters() {
+    const q = (searchInput.value || '').trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    let visible = 0;
+
+    for (const card of cards) {
+      const matchCat = activeCat === 'all' || card.dataset.category === activeCat;
+      const matchTier = activeTier === 'all' || card.dataset.tier === activeTier;
+      const hay = card.dataset.search || '';
+      const matchQuery = !terms.length || terms.every(t => hay.includes(t));
+      const show = matchCat && matchTier && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    }
+
+    resultCount.textContent = 'Showing ' + visible + ' of ' + cards.length + ' tools';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  catButtons.forEach(btn => btn.addEventListener('click', () => {
+    activeCat = btn.dataset.cat;
+    catButtons.forEach(b => b.classList.toggle('active', b === btn));
+    applyFilters();
+  }));
+
+  tierButtons.forEach(btn => btn.addEventListener('click', () => {
+    activeTier = btn.dataset.tier;
+    tierButtons.forEach(b => b.classList.toggle('active', b === btn));
+    applyFilters();
+  }));
+
+  searchInput.addEventListener('input', applyFilters);
+
+  resetBtn.addEventListener('click', () => {
+    searchInput.value = '';
+    activeCat = 'all';
+    activeTier = 'all';
+    catButtons.forEach(b => b.classList.toggle('active', b.dataset.cat === 'all'));
+    tierButtons.forEach(b => b.classList.toggle('active', b.dataset.tier === 'all'));
+    applyFilters();
+    searchInput.focus();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement !== searchInput && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      searchInput.focus();
+    }
+  });
+})();
+</script>
+
+  </main>
+
+  <footer>
+    <div class="disclosure-box">
+      <strong>AI-Assisted Curation &amp; Transparency Notice:</strong>
+      IndieStack Directory is compiled using an AI-assisted static site generator and structured open-source catalog verification.
+      All links point directly to official project websites with zero tracking cookies, zero paywalls, and no hidden referral redirects.
+      Always verify each project's current upstream license terms on its official repository before shipping.
+    </div>
+    <p>
+      <strong>IndieStack Directory</strong> &middot; 48 curated free &amp; open-source tools across 6 categories &middot;
+      <a href="tools.json">Download tools.json</a> &middot;
+      <a href="sitemap.xml">Sitemap</a> &middot;
+      Updated 2026-12-14
+    </p>
+  </footer>
+</div>
+</body>
+</html>

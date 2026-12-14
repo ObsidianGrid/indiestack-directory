@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Best Free Static Hosting, Embedded Databases &amp; Self-Hosted Dev Infra — IndieStack Directory</title>
+<meta name="description" content="Compare 8 reliable free-tier static hosting platforms, embedded SQL databases, single-binary backends, and open-source PaaS tools." />
+<link rel="canonical" href="https://obsidiangrid.github.io/indiestack-directory/categories/free-hosting.html" />
+<link rel="manifest" href="../manifest.webmanifest" />
+<meta name="theme-color" content="#070b14" />
+<meta property="og:title" content="Best Free Static Hosting, Embedded Databases &amp; Self-Hosted Dev Infra — IndieStack Directory" />
+<meta property="og:description" content="Compare 8 reliable free-tier static hosting platforms, embedded SQL databases, single-binary backends, and open-source PaaS tools." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://obsidiangrid.github.io/indiestack-directory/categories/free-hosting.html" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Best Free Static Hosting, Embedded Databases & Self-Hosted Dev Infra", "description": "Compare 8 reliable free-tier static hosting platforms, embedded SQL databases, single-binary backends, and open-source PaaS tools.", "url": "https://obsidiangrid.github.io/indiestack-directory/categories/free-hosting.html", "numberOfItems": 8, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cloudflare Pages", "url": "https://pages.cloudflare.com"}, {"@type": "ListItem", "position": 2, "name": "GitHub Pages", "url": "https://pages.github.com"}, {"@type": "ListItem", "position": 3, "name": "Netlify Free", "url": "https://www.netlify.com"}, {"@type": "ListItem", "position": 4, "name": "Supabase Free", "url": "https://supabase.com"}, {"@type": "ListItem", "position": 5, "name": "SQLite", "url": "https://www.sqlite.org"}, {"@type": "ListItem", "position": 6, "name": "PocketBase", "url": "https://pocketbase.io"}, {"@type": "ListItem", "position": 7, "name": "Coolify", "url": "https://coolify.io"}, {"@type": "ListItem", "position": 8, "name": "Render Free", "url": "https://render.com"}]}</script>
+<style>
+:root {
+  --bg: #070b14;
+  --bg-alt: #0b1120;
+  --surface: #111827;
+  --surface-hover: #172033;
+  --surface-2: #0d1424;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.30);
+  --text: #e2e8f0;
+  --text-strong: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #818cf8;
+  --oss-bg: rgba(34, 197, 94, 0.12);
+  --oss-border: rgba(34, 197, 94, 0.36);
+  --oss-text: #86efac;
+  --free-bg: rgba(56, 189, 248, 0.12);
+  --free-border: rgba(56, 189, 248, 0.36);
+  --free-text: #7dd3fc;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(circle at 18% 0%, rgba(56, 189, 248, 0.11), transparent 42%),
+              radial-gradient(circle at 85% 8%, rgba(129, 140, 248, 0.12), transparent 40%),
+              var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 24px 20px 68px; }
+
+/* Header & Navigation */
+.topbar {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 28px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 1.18rem; color: var(--text-strong); letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+.brand-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, #0284c7, #6366f1);
+  color: #fff; font-size: 0.85rem; font-weight: 800;
+}
+.brand span { color: var(--accent); }
+.nav-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.nav-pill {
+  font-size: 0.78rem; padding: 5px 11px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  transition: border-color 0.15s, background 0.15s;
+}
+.nav-pill:hover { border-color: var(--accent); background: var(--surface-hover); text-decoration: none; }
+.nav-pill.active {
+  background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.45); color: #bae6fd;
+}
+
+/* Hero */
+.hero { margin-bottom: 26px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.04em; text-transform: uppercase; color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.10); border: 1px solid rgba(56, 189, 248, 0.28);
+  padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+}
+h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -0.03em;
+  color: var(--text-strong); line-height: 1.18; margin-bottom: 12px;
+}
+.lead { color: var(--muted); font-size: 1.02rem; max-width: 780px; margin-bottom: 18px; }
+.stats-bar {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 12px; margin-bottom: 24px;
+}
+.stat-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 16px;
+}
+.stat-box small { display: block; color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.stat-box strong { font-size: 1.32rem; color: var(--text-strong); font-weight: 800; }
+
+/* Search & Filter Controls */
+.controls {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 18px; margin-bottom: 24px; display: flex; flex-direction: column; gap: 14px;
+}
+.search-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.search-wrap { position: relative; flex: 1 1 300px; }
+.search-input {
+  width: 100%; background: var(--bg-alt); color: var(--text-strong);
+  border: 1px solid var(--border-strong); border-radius: 10px;
+  padding: 11px 44px 11px 14px; font-size: 0.94rem; outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16); }
+.kbd-hint {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  font-size: 0.72rem; color: var(--muted); border: 1px solid var(--border-strong);
+  border-radius: 5px; padding: 1px 6px; font-family: ui-monospace, Consolas, monospace;
+  pointer-events: none;
+}
+.filter-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.filter-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-right: 2px; }
+.tab-btn, .license-btn, .reset-btn {
+  background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 999px; padding: 6px 13px; font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; transition: all 0.14s ease;
+}
+.tab-btn:hover, .license-btn:hover, .reset-btn:hover {
+  border-color: var(--accent); color: var(--text-strong);
+}
+.tab-btn.active {
+  background: linear-gradient(135deg, #0284c7, #4f46e5); color: #fff; border-color: transparent;
+}
+.license-btn.active {
+  background: rgba(34, 197, 94, 0.18); border-color: rgba(34, 197, 94, 0.55); color: #bbf7d0;
+}
+.license-btn[data-tier="Free Tier"].active {
+  background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.55); color: #bae6fd;
+}
+.results-meta {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  gap: 10px; font-size: 0.85rem; color: var(--muted); margin-bottom: 16px;
+}
+
+/* Tool Cards Grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+.tool-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 18px; display: flex; flex-direction: column; gap: 11px;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.tool-card:hover {
+  transform: translateY(-2px); border-color: var(--border-strong); background: var(--surface-hover);
+}
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.tool-title { font-size: 1.08rem; font-weight: 700; color: var(--text-strong); line-height: 1.25; }
+.tool-cat { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin-bottom: 2px; display: block; }
+.badge {
+  font-size: 0.71rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+}
+.badge-oss { background: var(--oss-bg); border: 1px solid var(--oss-border); color: var(--oss-text); }
+.badge-free { background: var(--free-bg); border: 1px solid var(--free-border); color: var(--free-text); }
+.tool-desc { font-size: 0.88rem; color: var(--muted); flex-grow: 1; }
+.tool-best { font-size: 0.81rem; color: #cbd5e1; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+.tool-best strong { color: var(--text-strong); }
+.meta-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip {
+  font-size: 0.71rem; padding: 2px 8px; border-radius: 6px;
+  background: var(--bg-alt); border: 1px solid var(--border); color: #cbd5e1;
+}
+.card-foot {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding-top: 10px; border-top: 1px solid var(--border); margin-top: 2px;
+}
+.license-text { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+.visit-btn {
+  font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 8px;
+  background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: #bae6fd;
+}
+.visit-btn:hover { background: rgba(56, 189, 248, 0.24); text-decoration: none; }
+
+/* Category Directory Strip */
+.section-title { font-size: 1.25rem; font-weight: 800; color: var(--text-strong); margin: 36px 0 14px; letter-spacing: -0.02em; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+.cat-card {
+  display: block; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 13px; padding: 16px; color: inherit; transition: border-color 0.15s, transform 0.15s;
+}
+.cat-card:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
+.cat-card h3 { font-size: 1rem; color: var(--text-strong); margin-bottom: 5px; }
+.cat-card p { font-size: 0.83rem; color: var(--muted); margin-bottom: 10px; }
+.cat-card .cat-meta { font-size: 0.77rem; font-weight: 700; color: var(--accent); }
+
+/* Comparison Table (Category Pages) */
+.table-wrap {
+  width: 100%; overflow-x: auto; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px; margin-bottom: 28px;
+}
+table { width: 100%; border-collapse: collapse; min-width: 780px; }
+thead th {
+  text-align: left; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--muted); background: var(--bg-alt); padding: 12px 14px; border-bottom: 1px solid var(--border);
+}
+tbody td {
+  padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.86rem; vertical-align: top;
+}
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: rgba(56, 189, 248, 0.04); }
+.empty-state {
+  text-align: center; padding: 40px 20px; background: var(--surface);
+  border: 1px dashed var(--border-strong); border-radius: 14px; color: var(--muted);
+}
+.breadcrumb { font-size: 0.83rem; color: var(--muted); margin-bottom: 14px; }
+
+/* Footer */
+footer {
+  margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--border);
+  font-size: 0.82rem; color: var(--muted); display: flex; flex-direction: column; gap: 8px;
+}
+.disclosure-box {
+  background: rgba(129, 140, 248, 0.08); border: 1px solid rgba(129, 140, 248, 0.25);
+  border-radius: 10px; padding: 12px 14px; color: #cbd5e1; font-size: 0.8rem;
+}
+.disclosure-box strong { color: var(--text-strong); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">IS</span>
+      IndieStack<span>Directory</span>
+    </a>
+    <nav class="nav-links" aria-label="Directory categories">
+      <a class="nav-pill" href="../index.html">All Tools</a><a class="nav-pill" href="../categories/game-dev.html">Game Dev</a><a class="nav-pill" href="../categories/audio-tools.html">Audio &amp; Music</a><a class="nav-pill" href="../categories/graphics-3d.html">Graphics &amp; UI</a><a class="nav-pill" href="../categories/local-ai.html">Local AI</a><a class="nav-pill active" href="../categories/free-hosting.html">Hosting &amp; Infra</a><a class="nav-pill" href="../categories/productivity.html">Productivity</a>
+    </nav>
+  </header>
+
+  <main>
+    
+<div class="breadcrumb">
+  <a href="../index.html">IndieStack Directory</a> &rsaquo; <span>Free Static Hosting &amp; Dev Infra</span>
+</div>
+
+<section class="hero">
+  <span class="eyebrow">Category Comparison Guide &middot; 8 Vetted Tools</span>
+  <h1>Best Free Static Hosting, Embedded Databases &amp; Self-Hosted Dev Infra</h1>
+  <p class="lead">Ship static websites, APIs, and local-first apps on global CDNs, embedded SQL engines, and self-hostable backends with generous free tiers and clean portability.</p>
+  <div class="stats-bar">
+    <div class="stat-box"><small>Tools Compared</small><strong>8</strong></div>
+    <div class="stat-box"><small>100% Open Source</small><strong>3</strong></div>
+    <div class="stat-box"><small>Free Tier Options</small><strong>5</strong></div>
+  </div>
+</section>
+
+<section class="controls" aria-label="Filter category comparison">
+  <div class="search-row">
+    <div class="search-wrap">
+      <input id="catSearch" class="search-input" type="search"
+             placeholder="Filter Hosting &amp; Infra tools by name, license, or platform..."
+             autocomplete="off" />
+      <span class="kbd-hint">/</span>
+    </div>
+    <div class="filter-group">
+      <button type="button" class="license-btn active" data-tier="all">All (8)</button>
+      <button type="button" class="license-btn" data-tier="100% Open Source">100% Open Source (3)</button>
+      <button type="button" class="license-btn" data-tier="Free Tier">Free Tier (5)</button>
+    </div>
+  </div>
+</section>
+
+<h2 class="section-title" style="margin-top:8px;">Side-by-Side Comparison Matrix</h2>
+<div class="table-wrap">
+  <table id="compareTable">
+    <thead>
+      <tr>
+        <th>Tool</th>
+        <th>License</th>
+        <th>Model</th>
+        <th>Platforms</th>
+        <th>Offline</th>
+        <th>Best For</th>
+        <th>Link</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-tier="Free Tier" data-search="cloudflare pages free cloud tier free tier high-traffic static sites, documentation &amp; edge workers functions at $0/mo web edge cdn static-hosting cdn edge https jamstack serverless"><td><strong style="color:var(--text-strong);">Cloudflare Pages</strong></td><td><span class="license-text">Free Cloud Tier</span></td><td><span class="badge badge-free">Free Tier</span></td><td>Web, Edge CDN</td><td>No</td><td>High-traffic static sites, documentation &amp; edge Workers functions at $0/mo</td><td><a href="https://pages.cloudflare.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="Free Tier" data-search="github pages free cloud tier free tier open-source project docs, portfolios &amp; automated github actions builds web git static-hosting git github-actions docs custom-domain"><td><strong style="color:var(--text-strong);">GitHub Pages</strong></td><td><span class="license-text">Free Cloud Tier</span></td><td><span class="badge badge-free">Free Tier</span></td><td>Web, Git</td><td>No</td><td>Open-source project docs, portfolios &amp; automated GitHub Actions builds</td><td><a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="Free Tier" data-search="netlify free free starter tier free tier instant branch deploy previews, static web utilities &amp; serverless functions web edge cdn static-hosting deploy-previews forms cdn jamstack"><td><strong style="color:var(--text-strong);">Netlify Free</strong></td><td><span class="license-text">Free Starter Tier</span></td><td><span class="badge badge-free">Free Tier</span></td><td>Web, Edge CDN</td><td>No</td><td>Instant branch deploy previews, static web utilities &amp; serverless functions</td><td><a href="https://www.netlify.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="Free Tier" data-search="supabase free apache-2.0 / free cloud free tier full-stack indie apps needing postgres + authentication without boilerplate web self-hosted postgres auth database baas realtime self-hosted"><td><strong style="color:var(--text-strong);">Supabase Free</strong></td><td><span class="license-text">Apache-2.0 / Free Cloud</span></td><td><span class="badge badge-free">Free Tier</span></td><td>Web, Self-Hosted</td><td>Self-Host</td><td>Full-stack indie apps needing Postgres + authentication without boilerplate</td><td><a href="https://supabase.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="sqlite public domain 100% open source embedded desktop/mobile storage, local-first apps &amp; fast read-heavy web services windows macos linux mobile sql database embedded local-first public-domain zero-config"><td><strong style="color:var(--text-strong);">SQLite</strong></td><td><span class="license-text">Public Domain</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux, Mobile</td><td>Yes</td><td>Embedded desktop/mobile storage, local-first apps &amp; fast read-heavy web services</td><td><a href="https://www.sqlite.org" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="pocketbase mit 100% open source lean indie saas backends, prototypes &amp; self-hosted apps with minimal ram windows macos linux backend go sqlite realtime auth single-binary"><td><strong style="color:var(--text-strong);">PocketBase</strong></td><td><span class="license-text">MIT</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux</td><td>Yes</td><td>Lean indie SaaS backends, prototypes &amp; self-hosted apps with minimal RAM</td><td><a href="https://pocketbase.io" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="coolify apache-2.0 100% open source running your own heroku/netlify-style deployment pipeline on any linux server linux self-hosted paas docker self-hosted devops git-deploy ssl"><td><strong style="color:var(--text-strong);">Coolify</strong></td><td><span class="license-text">Apache-2.0</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Linux, Self-Hosted</td><td>Self-Host</td><td>Running your own Heroku/Netlify-style deployment pipeline on any Linux server</td><td><a href="https://coolify.io" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="Free Tier" data-search="render free free cloud tier free tier simple static deployments &amp; hobby python/node api demos with automatic tls web cloud static-hosting cloud git-deploy tls web-services"><td><strong style="color:var(--text-strong);">Render Free</strong></td><td><span class="license-text">Free Cloud Tier</span></td><td><span class="badge badge-free">Free Tier</span></td><td>Web, Cloud</td><td>No</td><td>Simple static deployments &amp; hobby Python/Node API demos with automatic TLS</td><td><a href="https://render.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 class="section-title">Detailed Tool Profiles</h2>
+<section id="catCards" class="grid">
+  <article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="cloudflare pages free static hosting &amp; dev infra hosting &amp; infra free cloud tier free tier global jamstack &amp; static site host with unlimited bandwidth, free https &amp; drag-and-drop deploys. high-traffic static sites, documentation &amp; edge workers functions at $0/mo web edge cdn static-hosting cdn edge https jamstack serverless">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Cloudflare Pages</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Global Jamstack &amp; static site host with unlimited bandwidth, free HTTPS &amp; drag-and-drop deploys.</p>
+  <div class="tool-best"><strong>Best for:</strong> High-traffic static sites, documentation &amp; edge Workers functions at $0/mo</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Edge CDN</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Cloud Tier</span>
+    <a class="visit-btn" href="https://pages.cloudflare.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="github pages free static hosting &amp; dev infra hosting &amp; infra free cloud tier free tier zero-cost static website hosting published directly from public github repositories. open-source project docs, portfolios &amp; automated github actions builds web git static-hosting git github-actions docs custom-domain">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">GitHub Pages</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Zero-cost static website hosting published directly from public GitHub repositories.</p>
+  <div class="tool-best"><strong>Best for:</strong> Open-source project docs, portfolios &amp; automated GitHub Actions builds</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Git</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Cloud Tier</span>
+    <a class="visit-btn" href="https://pages.github.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="netlify free free static hosting &amp; dev infra hosting &amp; infra free starter tier free tier developer-friendly static hosting with atomic deploys, pr previews &amp; built-in forms. instant branch deploy previews, static web utilities &amp; serverless functions web edge cdn static-hosting deploy-previews forms cdn jamstack">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Netlify Free</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Developer-friendly static hosting with atomic deploys, PR previews &amp; built-in forms.</p>
+  <div class="tool-best"><strong>Best for:</strong> Instant branch deploy previews, static web utilities &amp; serverless functions</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Edge CDN</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Starter Tier</span>
+    <a class="visit-btn" href="https://www.netlify.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="supabase free free static hosting &amp; dev infra hosting &amp; infra apache-2.0 / free cloud free tier open-source postgres developer platform with auth, instant rest apis, realtime &amp; storage. full-stack indie apps needing postgres + authentication without boilerplate web self-hosted postgres auth database baas realtime self-hosted">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Supabase Free</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Open-source Postgres developer platform with Auth, instant REST APIs, Realtime &amp; Storage.</p>
+  <div class="tool-best"><strong>Best for:</strong> Full-stack indie apps needing Postgres + authentication without boilerplate</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Self-Host</span></div>
+  <div class="card-foot">
+    <span class="license-text">Apache-2.0 / Free Cloud</span>
+    <a class="visit-btn" href="https://supabase.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="100% Open Source" data-search="sqlite free static hosting &amp; dev infra hosting &amp; infra public domain 100% open source battle-tested, zero-configuration single-file relational sql database library. embedded desktop/mobile storage, local-first apps &amp; fast read-heavy web services windows macos linux mobile sql database embedded local-first public-domain zero-config">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">SQLite</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Battle-tested, zero-configuration single-file relational SQL database library.</p>
+  <div class="tool-best"><strong>Best for:</strong> Embedded desktop/mobile storage, local-first apps &amp; fast read-heavy web services</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Public Domain</span>
+    <a class="visit-btn" href="https://www.sqlite.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="100% Open Source" data-search="pocketbase free static hosting &amp; dev infra hosting &amp; infra mit 100% open source open-source backend in one go binary combining embedded sqlite, realtime api &amp; admin ui. lean indie saas backends, prototypes &amp; self-hosted apps with minimal ram windows macos linux backend go sqlite realtime auth single-binary">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">PocketBase</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-source backend in one Go binary combining embedded SQLite, realtime API &amp; admin UI.</p>
+  <div class="tool-best"><strong>Best for:</strong> Lean indie SaaS backends, prototypes &amp; self-hosted apps with minimal RAM</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://pocketbase.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="100% Open Source" data-search="coolify free static hosting &amp; dev infra hosting &amp; infra apache-2.0 100% open source self-hostable paas control plane for deploying static sites, containers &amp; databases via git. running your own heroku/netlify-style deployment pipeline on any linux server linux self-hosted paas docker self-hosted devops git-deploy ssl">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Coolify</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Self-hostable PaaS control plane for deploying static sites, containers &amp; databases via Git.</p>
+  <div class="tool-best"><strong>Best for:</strong> Running your own Heroku/Netlify-style deployment pipeline on any Linux server</div>
+  <div class="meta-row"><span class="chip">Linux</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Self-Host</span></div>
+  <div class="card-foot">
+    <span class="license-text">Apache-2.0</span>
+    <a class="visit-btn" href="https://coolify.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="free-hosting" data-tier="Free Tier" data-search="render free free static hosting &amp; dev infra hosting &amp; infra free cloud tier free tier unified cloud host offering free global static sites and starter web services from git. simple static deployments &amp; hobby python/node api demos with automatic tls web cloud static-hosting cloud git-deploy tls web-services">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Render Free</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Unified cloud host offering free global static sites and starter web services from Git.</p>
+  <div class="tool-best"><strong>Best for:</strong> Simple static deployments &amp; hobby Python/Node API demos with automatic TLS</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Cloud</span><span class="chip">Offline: No</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Cloud Tier</span>
+    <a class="visit-btn" href="https://render.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+</section>
+
+<h2 class="section-title">Other Free Creator &amp; Developer Categories</h2>
+<section class="cat-grid">
+  <a class="cat-card" href="game-dev.html"><h3>Game Dev Engines &amp; Frameworks</h3><p>Compare 8 genuine free &amp; open-source game engines, 2D/3D frameworks, tilemap editors, and 3D asset suites with zero royalties.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="audio-tools.html"><h3>Audio &amp; Music Production</h3><p>Compare 8 free &amp; open-source digital audio workstations, wavetable synthesizers, modular racks, and multitrack sound editors.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="graphics-3d.html"><h3>Graphics, 3D &amp; UI Design</h3><p>Compare 8 free &amp; open-source raster editors, vector illustration suites, digital painting apps, RAW darkrooms, CAD tools, and UI design platforms.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="local-ai.html"><h3>Local AI &amp; Creative ML</h3><p>Compare 8 free &amp; open-source tools for running LLMs, node-based diffusion workflows, and offline speech-to-text privately on local hardware.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="productivity.html"><h3>Productivity &amp; Writing</h3><p>Compare 8 free &amp; open-source Markdown knowledge bases, office suites, modern typesetting engines, diagramming whiteboards, and citation managers.</p><div class="cat-meta">Open comparison guide &rarr;</div></a>
+</section>
+
+<script>
+(function() {
+  const input = document.getElementById('catSearch');
+  const rows = Array.from(document.querySelectorAll('#compareTable tbody tr'));
+  const cards = Array.from(document.querySelectorAll('#catCards .tool-card'));
+  const tierButtons = Array.from(document.querySelectorAll('.license-btn'));
+  let activeTier = 'all';
+
+  function filterCategory() {
+    const q = (input.value || '').trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    const matchEl = el => {
+      const okTier = activeTier === 'all' || el.dataset.tier === activeTier;
+      const hay = el.dataset.search || '';
+      const okQ = !terms.length || terms.every(t => hay.includes(t));
+      return okTier && okQ;
+    };
+    rows.forEach(r => r.style.display = matchEl(r) ? '' : 'none');
+    cards.forEach(c => c.style.display = matchEl(c) ? '' : 'none');
+  }
+
+  tierButtons.forEach(btn => btn.addEventListener('click', () => {
+    activeTier = btn.dataset.tier;
+    tierButtons.forEach(b => b.classList.toggle('active', b === btn));
+    filterCategory();
+  }));
+  input.addEventListener('input', filterCategory);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement !== input && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+})();
+</script>
+
+  </main>
+
+  <footer>
+    <div class="disclosure-box">
+      <strong>AI-Assisted Curation &amp; Transparency Notice:</strong>
+      IndieStack Directory is compiled using an AI-assisted static site generator and structured open-source catalog verification.
+      All links point directly to official project websites with zero tracking cookies, zero paywalls, and no hidden referral redirects.
+      Always verify each project's current upstream license terms on its official repository before shipping.
+    </div>
+    <p>
+      <strong>IndieStack Directory</strong> &middot; 48 curated free &amp; open-source tools across 6 categories &middot;
+      <a href="../tools.json">Download tools.json</a> &middot;
+      <a href="../sitemap.xml">Sitemap</a> &middot;
+      Updated 2026-12-14
+    </p>
+  </footer>
+</div>
+</body>
+</html>

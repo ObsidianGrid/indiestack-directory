@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Best Free &amp; Open-Source Writing, Note-Taking &amp; Productivity Tools — IndieStack Directory</title>
+<meta name="description" content="Compare 8 free &amp; open-source Markdown knowledge bases, office suites, modern typesetting engines, diagramming whiteboards, and citation managers." />
+<link rel="canonical" href="https://obsidiangrid.github.io/indiestack-directory/categories/productivity.html" />
+<link rel="manifest" href="../manifest.webmanifest" />
+<meta name="theme-color" content="#070b14" />
+<meta property="og:title" content="Best Free &amp; Open-Source Writing, Note-Taking &amp; Productivity Tools — IndieStack Directory" />
+<meta property="og:description" content="Compare 8 free &amp; open-source Markdown knowledge bases, office suites, modern typesetting engines, diagramming whiteboards, and citation managers." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://obsidiangrid.github.io/indiestack-directory/categories/productivity.html" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Best Free & Open-Source Writing, Note-Taking & Productivity Tools", "description": "Compare 8 free & open-source Markdown knowledge bases, office suites, modern typesetting engines, diagramming whiteboards, and citation managers.", "url": "https://obsidiangrid.github.io/indiestack-directory/categories/productivity.html", "numberOfItems": 8, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Obsidian", "url": "https://obsidian.md"}, {"@type": "ListItem", "position": 2, "name": "Logseq", "url": "https://logseq.com"}, {"@type": "ListItem", "position": 3, "name": "LibreOffice", "url": "https://www.libreoffice.org"}, {"@type": "ListItem", "position": 4, "name": "Typst", "url": "https://typst.app"}, {"@type": "ListItem", "position": 5, "name": "Excalidraw", "url": "https://excalidraw.com"}, {"@type": "ListItem", "position": 6, "name": "Zotero", "url": "https://www.zotero.org"}, {"@type": "ListItem", "position": 7, "name": "Joplin", "url": "https://joplinapp.org"}, {"@type": "ListItem", "position": 8, "name": "AppFlowy", "url": "https://www.appflowy.io"}]}</script>
+<style>
+:root {
+  --bg: #070b14;
+  --bg-alt: #0b1120;
+  --surface: #111827;
+  --surface-hover: #172033;
+  --surface-2: #0d1424;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.30);
+  --text: #e2e8f0;
+  --text-strong: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #818cf8;
+  --oss-bg: rgba(34, 197, 94, 0.12);
+  --oss-border: rgba(34, 197, 94, 0.36);
+  --oss-text: #86efac;
+  --free-bg: rgba(56, 189, 248, 0.12);
+  --free-border: rgba(56, 189, 248, 0.36);
+  --free-text: #7dd3fc;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(circle at 18% 0%, rgba(56, 189, 248, 0.11), transparent 42%),
+              radial-gradient(circle at 85% 8%, rgba(129, 140, 248, 0.12), transparent 40%),
+              var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 24px 20px 68px; }
+
+/* Header & Navigation */
+.topbar {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 28px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 1.18rem; color: var(--text-strong); letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+.brand-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, #0284c7, #6366f1);
+  color: #fff; font-size: 0.85rem; font-weight: 800;
+}
+.brand span { color: var(--accent); }
+.nav-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.nav-pill {
+  font-size: 0.78rem; padding: 5px 11px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  transition: border-color 0.15s, background 0.15s;
+}
+.nav-pill:hover { border-color: var(--accent); background: var(--surface-hover); text-decoration: none; }
+.nav-pill.active {
+  background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.45); color: #bae6fd;
+}
+
+/* Hero */
+.hero { margin-bottom: 26px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.04em; text-transform: uppercase; color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.10); border: 1px solid rgba(56, 189, 248, 0.28);
+  padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+}
+h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -0.03em;
+  color: var(--text-strong); line-height: 1.18; margin-bottom: 12px;
+}
+.lead { color: var(--muted); font-size: 1.02rem; max-width: 780px; margin-bottom: 18px; }
+.stats-bar {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 12px; margin-bottom: 24px;
+}
+.stat-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 16px;
+}
+.stat-box small { display: block; color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.stat-box strong { font-size: 1.32rem; color: var(--text-strong); font-weight: 800; }
+
+/* Search & Filter Controls */
+.controls {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 18px; margin-bottom: 24px; display: flex; flex-direction: column; gap: 14px;
+}
+.search-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.search-wrap { position: relative; flex: 1 1 300px; }
+.search-input {
+  width: 100%; background: var(--bg-alt); color: var(--text-strong);
+  border: 1px solid var(--border-strong); border-radius: 10px;
+  padding: 11px 44px 11px 14px; font-size: 0.94rem; outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16); }
+.kbd-hint {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  font-size: 0.72rem; color: var(--muted); border: 1px solid var(--border-strong);
+  border-radius: 5px; padding: 1px 6px; font-family: ui-monospace, Consolas, monospace;
+  pointer-events: none;
+}
+.filter-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.filter-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-right: 2px; }
+.tab-btn, .license-btn, .reset-btn {
+  background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 999px; padding: 6px 13px; font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; transition: all 0.14s ease;
+}
+.tab-btn:hover, .license-btn:hover, .reset-btn:hover {
+  border-color: var(--accent); color: var(--text-strong);
+}
+.tab-btn.active {
+  background: linear-gradient(135deg, #0284c7, #4f46e5); color: #fff; border-color: transparent;
+}
+.license-btn.active {
+  background: rgba(34, 197, 94, 0.18); border-color: rgba(34, 197, 94, 0.55); color: #bbf7d0;
+}
+.license-btn[data-tier="Free Tier"].active {
+  background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.55); color: #bae6fd;
+}
+.results-meta {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  gap: 10px; font-size: 0.85rem; color: var(--muted); margin-bottom: 16px;
+}
+
+/* Tool Cards Grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+.tool-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 18px; display: flex; flex-direction: column; gap: 11px;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.tool-card:hover {
+  transform: translateY(-2px); border-color: var(--border-strong); background: var(--surface-hover);
+}
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.tool-title { font-size: 1.08rem; font-weight: 700; color: var(--text-strong); line-height: 1.25; }
+.tool-cat { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin-bottom: 2px; display: block; }
+.badge {
+  font-size: 0.71rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+}
+.badge-oss { background: var(--oss-bg); border: 1px solid var(--oss-border); color: var(--oss-text); }
+.badge-free { background: var(--free-bg); border: 1px solid var(--free-border); color: var(--free-text); }
+.tool-desc { font-size: 0.88rem; color: var(--muted); flex-grow: 1; }
+.tool-best { font-size: 0.81rem; color: #cbd5e1; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+.tool-best strong { color: var(--text-strong); }
+.meta-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip {
+  font-size: 0.71rem; padding: 2px 8px; border-radius: 6px;
+  background: var(--bg-alt); border: 1px solid var(--border); color: #cbd5e1;
+}
+.card-foot {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding-top: 10px; border-top: 1px solid var(--border); margin-top: 2px;
+}
+.license-text { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+.visit-btn {
+  font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 8px;
+  background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: #bae6fd;
+}
+.visit-btn:hover { background: rgba(56, 189, 248, 0.24); text-decoration: none; }
+
+/* Category Directory Strip */
+.section-title { font-size: 1.25rem; font-weight: 800; color: var(--text-strong); margin: 36px 0 14px; letter-spacing: -0.02em; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+.cat-card {
+  display: block; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 13px; padding: 16px; color: inherit; transition: border-color 0.15s, transform 0.15s;
+}
+.cat-card:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
+.cat-card h3 { font-size: 1rem; color: var(--text-strong); margin-bottom: 5px; }
+.cat-card p { font-size: 0.83rem; color: var(--muted); margin-bottom: 10px; }
+.cat-card .cat-meta { font-size: 0.77rem; font-weight: 700; color: var(--accent); }
+
+/* Comparison Table (Category Pages) */
+.table-wrap {
+  width: 100%; overflow-x: auto; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px; margin-bottom: 28px;
+}
+table { width: 100%; border-collapse: collapse; min-width: 780px; }
+thead th {
+  text-align: left; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--muted); background: var(--bg-alt); padding: 12px 14px; border-bottom: 1px solid var(--border);
+}
+tbody td {
+  padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.86rem; vertical-align: top;
+}
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: rgba(56, 189, 248, 0.04); }
+.empty-state {
+  text-align: center; padding: 40px 20px; background: var(--surface);
+  border: 1px dashed var(--border-strong); border-radius: 14px; color: var(--muted);
+}
+.breadcrumb { font-size: 0.83rem; color: var(--muted); margin-bottom: 14px; }
+
+/* Footer */
+footer {
+  margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--border);
+  font-size: 0.82rem; color: var(--muted); display: flex; flex-direction: column; gap: 8px;
+}
+.disclosure-box {
+  background: rgba(129, 140, 248, 0.08); border: 1px solid rgba(129, 140, 248, 0.25);
+  border-radius: 10px; padding: 12px 14px; color: #cbd5e1; font-size: 0.8rem;
+}
+.disclosure-box strong { color: var(--text-strong); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">IS</span>
+      IndieStack<span>Directory</span>
+    </a>
+    <nav class="nav-links" aria-label="Directory categories">
+      <a class="nav-pill" href="../index.html">All Tools</a><a class="nav-pill" href="../categories/game-dev.html">Game Dev</a><a class="nav-pill" href="../categories/audio-tools.html">Audio &amp; Music</a><a class="nav-pill" href="../categories/graphics-3d.html">Graphics &amp; UI</a><a class="nav-pill" href="../categories/local-ai.html">Local AI</a><a class="nav-pill" href="../categories/free-hosting.html">Hosting &amp; Infra</a><a class="nav-pill active" href="../categories/productivity.html">Productivity</a>
+    </nav>
+  </header>
+
+  <main>
+    
+<div class="breadcrumb">
+  <a href="../index.html">IndieStack Directory</a> &rsaquo; <span>Productivity &amp; Writing</span>
+</div>
+
+<section class="hero">
+  <span class="eyebrow">Category Comparison Guide &middot; 8 Vetted Tools</span>
+  <h1>Best Free &amp; Open-Source Writing, Note-Taking &amp; Productivity Tools</h1>
+  <p class="lead">Organize documentation, research libraries, technical manuscripts, and architecture diagrams in plain-text and open-format workspaces you permanently control.</p>
+  <div class="stats-bar">
+    <div class="stat-box"><small>Tools Compared</small><strong>8</strong></div>
+    <div class="stat-box"><small>100% Open Source</small><strong>7</strong></div>
+    <div class="stat-box"><small>Free Tier Options</small><strong>1</strong></div>
+  </div>
+</section>
+
+<section class="controls" aria-label="Filter category comparison">
+  <div class="search-row">
+    <div class="search-wrap">
+      <input id="catSearch" class="search-input" type="search"
+             placeholder="Filter Productivity tools by name, license, or platform..."
+             autocomplete="off" />
+      <span class="kbd-hint">/</span>
+    </div>
+    <div class="filter-group">
+      <button type="button" class="license-btn active" data-tier="all">All (8)</button>
+      <button type="button" class="license-btn" data-tier="100% Open Source">100% Open Source (7)</button>
+      <button type="button" class="license-btn" data-tier="Free Tier">Free Tier (1)</button>
+    </div>
+  </div>
+</section>
+
+<h2 class="section-title" style="margin-top:8px;">Side-by-Side Comparison Matrix</h2>
+<div class="table-wrap">
+  <table id="compareTable">
+    <thead>
+      <tr>
+        <th>Tool</th>
+        <th>License</th>
+        <th>Model</th>
+        <th>Platforms</th>
+        <th>Offline</th>
+        <th>Best For</th>
+        <th>Link</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-tier="Free Tier" data-search="obsidian free personal &amp; commercial free tier personal wikis, game design docs &amp; long-term notes stored as plain .md files windows macos linux mobile markdown notes pkm local-first graph plugins"><td><strong style="color:var(--text-strong);">Obsidian</strong></td><td><span class="license-text">Free Personal &amp; Commercial</span></td><td><span class="badge badge-free">Free Tier</span></td><td>Windows, macOS, Linux, Mobile</td><td>Yes</td><td>Personal wikis, game design docs &amp; long-term notes stored as plain .md files</td><td><a href="https://obsidian.md" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="logseq agplv3 100% open source daily journals, bidirectional block references, pdf highlights &amp; spaced repetition windows macos linux mobile outliner markdown org-mode pkm local-first flashcards"><td><strong style="color:var(--text-strong);">Logseq</strong></td><td><span class="license-text">AGPLv3</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux, Mobile</td><td>Yes</td><td>Daily journals, bidirectional block references, PDF highlights &amp; spaced repetition</td><td><a href="https://logseq.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="libreoffice mpl-2.0 100% open source documents, financial spreadsheets, slide decks &amp; docx/xlsx compatibility windows macos linux office spreadsheets documents presentations pdf offline"><td><strong style="color:var(--text-strong);">LibreOffice</strong></td><td><span class="license-text">MPL-2.0</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux</td><td>Yes</td><td>Documents, financial spreadsheets, slide decks &amp; DOCX/XLSX compatibility</td><td><a href="https://www.libreoffice.org" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="typst apache-2.0 100% open source technical documentation, ebooks, academic papers &amp; clean resumes without latex friction windows macos linux web typesetting pdf latex-alternative rust publishing writing"><td><strong style="color:var(--text-strong);">Typst</strong></td><td><span class="license-text">Apache-2.0</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux, Web</td><td>Yes</td><td>Technical documentation, ebooks, academic papers &amp; clean resumes without LaTeX friction</td><td><a href="https://typst.app" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="excalidraw mit 100% open source system architecture diagrams, wireframes &amp; quick visual brainstorming web self-hosted whiteboard diagrams wireframes svg collaboration sketch"><td><strong style="color:var(--text-strong);">Excalidraw</strong></td><td><span class="license-text">MIT</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Web, Self-Hosted</td><td>Yes</td><td>System architecture diagrams, wireframes &amp; quick visual brainstorming</td><td><a href="https://excalidraw.com" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="zotero agplv3 100% open source academic papers, technical research libraries &amp; bibtex/csl bibliographies windows macos linux mobile research citations bibtex pdf bibliography academic"><td><strong style="color:var(--text-strong);">Zotero</strong></td><td><span class="license-text">AGPLv3</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux, Mobile</td><td>Yes</td><td>Academic papers, technical research libraries &amp; BibTeX/CSL bibliographies</td><td><a href="https://www.zotero.org" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="joplin agplv3 100% open source encrypted notebooks, web clipping &amp; syncing across desktop and mobile windows macos linux mobile notes markdown encrypted sync web-clipper todo"><td><strong style="color:var(--text-strong);">Joplin</strong></td><td><span class="license-text">AGPLv3</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux, Mobile</td><td>Yes</td><td>Encrypted notebooks, web clipping &amp; syncing across desktop and mobile</td><td><a href="https://joplinapp.org" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr><tr data-tier="100% Open Source" data-search="appflowy agplv3 100% open source project planning, structured tables &amp; self-owned notion-style workspaces windows macos linux mobile workspace kanban databases wiki local-first flutter"><td><strong style="color:var(--text-strong);">AppFlowy</strong></td><td><span class="license-text">AGPLv3</span></td><td><span class="badge badge-oss">100% Open Source</span></td><td>Windows, macOS, Linux, Mobile</td><td>Yes</td><td>Project planning, structured tables &amp; self-owned Notion-style workspaces</td><td><a href="https://www.appflowy.io" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 class="section-title">Detailed Tool Profiles</h2>
+<section id="catCards" class="grid">
+  <article class="tool-card" data-category="productivity" data-tier="Free Tier" data-search="obsidian productivity &amp; writing productivity free personal &amp; commercial free tier private, local-first markdown knowledge base with wikilinks, graph view &amp; canvas. personal wikis, game design docs &amp; long-term notes stored as plain .md files windows macos linux mobile markdown notes pkm local-first graph plugins">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Obsidian</h3>
+    </div>
+    <span class="badge badge-free">Free Tier</span>
+  </div>
+  <p class="tool-desc">Private, local-first Markdown knowledge base with wikilinks, graph view &amp; Canvas.</p>
+  <div class="tool-best"><strong>Best for:</strong> Personal wikis, game design docs &amp; long-term notes stored as plain .md files</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Free Personal &amp; Commercial</span>
+    <a class="visit-btn" href="https://obsidian.md" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="logseq productivity &amp; writing productivity agplv3 100% open source open-source, local-first outliner and knowledge graph built on markdown &amp; org-mode. daily journals, bidirectional block references, pdf highlights &amp; spaced repetition windows macos linux mobile outliner markdown org-mode pkm local-first flashcards">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Logseq</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-source, local-first outliner and knowledge graph built on Markdown &amp; Org-mode.</p>
+  <div class="tool-best"><strong>Best for:</strong> Daily journals, bidirectional block references, PDF highlights &amp; spaced repetition</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://logseq.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="libreoffice productivity &amp; writing productivity mpl-2.0 100% open source complete offline office suite with writer, calc, impress, draw &amp; clean pdf export. documents, financial spreadsheets, slide decks &amp; docx/xlsx compatibility windows macos linux office spreadsheets documents presentations pdf offline">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">LibreOffice</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Complete offline office suite with Writer, Calc, Impress, Draw &amp; clean PDF export.</p>
+  <div class="tool-best"><strong>Best for:</strong> Documents, financial spreadsheets, slide decks &amp; DOCX/XLSX compatibility</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MPL-2.0</span>
+    <a class="visit-btn" href="https://www.libreoffice.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="typst productivity &amp; writing productivity apache-2.0 100% open source modern markup-based typesetting system compiling publication-grade pdfs in milliseconds. technical documentation, ebooks, academic papers &amp; clean resumes without latex friction windows macos linux web typesetting pdf latex-alternative rust publishing writing">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Typst</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Modern markup-based typesetting system compiling publication-grade PDFs in milliseconds.</p>
+  <div class="tool-best"><strong>Best for:</strong> Technical documentation, ebooks, academic papers &amp; clean resumes without LaTeX friction</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Web</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">Apache-2.0</span>
+    <a class="visit-btn" href="https://typst.app" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="excalidraw productivity &amp; writing productivity mit 100% open source virtual collaborative whiteboard for sketching crisp hand-drawn style diagrams. system architecture diagrams, wireframes &amp; quick visual brainstorming web self-hosted whiteboard diagrams wireframes svg collaboration sketch">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Excalidraw</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Virtual collaborative whiteboard for sketching crisp hand-drawn style diagrams.</p>
+  <div class="tool-best"><strong>Best for:</strong> System architecture diagrams, wireframes &amp; quick visual brainstorming</div>
+  <div class="meta-row"><span class="chip">Web</span><span class="chip">Self-Hosted</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">MIT</span>
+    <a class="visit-btn" href="https://excalidraw.com" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="zotero productivity &amp; writing productivity agplv3 100% open source research assistant for collecting sources, annotating pdfs &amp; formatting citations. academic papers, technical research libraries &amp; bibtex/csl bibliographies windows macos linux mobile research citations bibtex pdf bibliography academic">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Zotero</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Research assistant for collecting sources, annotating PDFs &amp; formatting citations.</p>
+  <div class="tool-best"><strong>Best for:</strong> Academic papers, technical research libraries &amp; BibTeX/CSL bibliographies</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://www.zotero.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="joplin productivity &amp; writing productivity agplv3 100% open source end-to-end encrypted markdown note-taking and to-do app with flexible cloud sync. encrypted notebooks, web clipping &amp; syncing across desktop and mobile windows macos linux mobile notes markdown encrypted sync web-clipper todo">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">Joplin</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">End-to-end encrypted Markdown note-taking and to-do app with flexible cloud sync.</p>
+  <div class="tool-best"><strong>Best for:</strong> Encrypted notebooks, web clipping &amp; syncing across desktop and mobile</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://joplinapp.org" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+<article class="tool-card" data-category="productivity" data-tier="100% Open Source" data-search="appflowy productivity &amp; writing productivity agplv3 100% open source open-source local-first workspace combining wikis, databases, grids &amp; kanban boards. project planning, structured tables &amp; self-owned notion-style workspaces windows macos linux mobile workspace kanban databases wiki local-first flutter">
+  <div class="card-head">
+    <div>
+      
+      <h3 class="tool-title">AppFlowy</h3>
+    </div>
+    <span class="badge badge-oss">100% Open Source</span>
+  </div>
+  <p class="tool-desc">Open-source local-first workspace combining wikis, databases, grids &amp; kanban boards.</p>
+  <div class="tool-best"><strong>Best for:</strong> Project planning, structured tables &amp; self-owned Notion-style workspaces</div>
+  <div class="meta-row"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Mobile</span><span class="chip">Offline: Yes</span></div>
+  <div class="card-foot">
+    <span class="license-text">AGPLv3</span>
+    <a class="visit-btn" href="https://www.appflowy.io" target="_blank" rel="noopener noreferrer">Official Site &rarr;</a>
+  </div>
+</article>
+</section>
+
+<h2 class="section-title">Other Free Creator &amp; Developer Categories</h2>
+<section class="cat-grid">
+  <a class="cat-card" href="game-dev.html"><h3>Game Dev Engines &amp; Frameworks</h3><p>Compare 8 genuine free &amp; open-source game engines, 2D/3D frameworks, tilemap editors, and 3D asset suites with zero royalties.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="audio-tools.html"><h3>Audio &amp; Music Production</h3><p>Compare 8 free &amp; open-source digital audio workstations, wavetable synthesizers, modular racks, and multitrack sound editors.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="graphics-3d.html"><h3>Graphics, 3D &amp; UI Design</h3><p>Compare 8 free &amp; open-source raster editors, vector illustration suites, digital painting apps, RAW darkrooms, CAD tools, and UI design platforms.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="local-ai.html"><h3>Local AI &amp; Creative ML</h3><p>Compare 8 free &amp; open-source tools for running LLMs, node-based diffusion workflows, and offline speech-to-text privately on local hardware.</p><div class="cat-meta">Open comparison guide &rarr;</div></a><a class="cat-card" href="free-hosting.html"><h3>Free Static Hosting &amp; Dev Infra</h3><p>Compare 8 reliable free-tier static hosting platforms, embedded SQL databases, single-binary backends, and open-source PaaS tools.</p><div class="cat-meta">Open comparison guide &rarr;</div></a>
+</section>
+
+<script>
+(function() {
+  const input = document.getElementById('catSearch');
+  const rows = Array.from(document.querySelectorAll('#compareTable tbody tr'));
+  const cards = Array.from(document.querySelectorAll('#catCards .tool-card'));
+  const tierButtons = Array.from(document.querySelectorAll('.license-btn'));
+  let activeTier = 'all';
+
+  function filterCategory() {
+    const q = (input.value || '').trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    const matchEl = el => {
+      const okTier = activeTier === 'all' || el.dataset.tier === activeTier;
+      const hay = el.dataset.search || '';
+      const okQ = !terms.length || terms.every(t => hay.includes(t));
+      return okTier && okQ;
+    };
+    rows.forEach(r => r.style.display = matchEl(r) ? '' : 'none');
+    cards.forEach(c => c.style.display = matchEl(c) ? '' : 'none');
+  }
+
+  tierButtons.forEach(btn => btn.addEventListener('click', () => {
+    activeTier = btn.dataset.tier;
+    tierButtons.forEach(b => b.classList.toggle('active', b === btn));
+    filterCategory();
+  }));
+  input.addEventListener('input', filterCategory);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement !== input && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+})();
+</script>
+
+  </main>
+
+  <footer>
+    <div class="disclosure-box">
+      <strong>AI-Assisted Curation &amp; Transparency Notice:</strong>
+      IndieStack Directory is compiled using an AI-assisted static site generator and structured open-source catalog verification.
+      All links point directly to official project websites with zero tracking cookies, zero paywalls, and no hidden referral redirects.
+      Always verify each project's current upstream license terms on its official repository before shipping.
+    </div>
+    <p>
+      <strong>IndieStack Directory</strong> &middot; 48 curated free &amp; open-source tools across 6 categories &middot;
+      <a href="../tools.json">Download tools.json</a> &middot;
+      <a href="../sitemap.xml">Sitemap</a> &middot;
+      Updated 2026-12-14
+    </p>
+  </footer>
+</div>
+</body>
+</html>

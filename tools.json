@@ -1,0 +1,1218 @@
+{
+  "directory": "IndieStack Directory",
+  "updated_at": "2026-12-14",
+  "ai_assisted_curation_disclosure": "Compiled via an AI-assisted static directory builder. Verify upstream licenses on official project sites.",
+  "category_count": 6,
+  "tool_count": 48,
+  "categories": [
+    {
+      "slug": "game-dev",
+      "name": "Game Dev Engines & Frameworks",
+      "short_name": "Game Dev",
+      "badge": "GD",
+      "accent": "#38bdf8",
+      "seo_title": "Best Free & Open-Source Game Engines & Frameworks",
+      "description": "Compare 8 genuine free & open-source game engines, 2D/3D frameworks, tilemap editors, and 3D asset suites with zero royalties.",
+      "intro": "Build 2D, 3D, WebGL, and cross-platform indie games with zero licensing royalties. Every engine and game-asset tool below is actively maintained and free to ship with."
+    },
+    {
+      "slug": "audio-tools",
+      "name": "Audio & Music Production",
+      "short_name": "Audio & Music",
+      "badge": "AU",
+      "accent": "#a78bfa",
+      "seo_title": "Best Free & Open-Source DAWs, Synths & Audio Tools",
+      "description": "Compare 8 free & open-source digital audio workstations, wavetable synthesizers, modular racks, and multitrack sound editors.",
+      "intro": "Record, synthesize, mix, and master sound effects and music tracks locally with studio-capable open-source DAWs, wavetable synths, and sheet-music engravers."
+    },
+    {
+      "slug": "graphics-3d",
+      "name": "Graphics, 3D & UI Design",
+      "short_name": "Graphics & UI",
+      "badge": "UI",
+      "accent": "#f472b6",
+      "seo_title": "Best Free & Open-Source Graphics, Vector, Photo & UI Tools",
+      "description": "Compare 8 free & open-source raster editors, vector illustration suites, digital painting apps, RAW darkrooms, CAD tools, and UI design platforms.",
+      "intro": "Create vector illustrations, concept paintings, collaborative UI prototypes, parametric 3D CAD models, and RAW photo grades without monthly subscription lock-in."
+    },
+    {
+      "slug": "local-ai",
+      "name": "Local AI & Creative ML",
+      "short_name": "Local AI",
+      "badge": "AI",
+      "accent": "#34d399",
+      "seo_title": "Best Free & Open-Source Local AI, LLM & Diffusion Tools",
+      "description": "Compare 8 free & open-source tools for running LLMs, node-based diffusion workflows, and offline speech-to-text privately on local hardware.",
+      "intro": "Run open-weights language models, image generation pipelines, and speech transcription locally on your own workstation for predictable performance and total privacy."
+    },
+    {
+      "slug": "free-hosting",
+      "name": "Free Static Hosting & Dev Infra",
+      "short_name": "Hosting & Infra",
+      "badge": "INF",
+      "accent": "#fbbf24",
+      "seo_title": "Best Free Static Hosting, Embedded Databases & Self-Hosted Dev Infra",
+      "description": "Compare 8 reliable free-tier static hosting platforms, embedded SQL databases, single-binary backends, and open-source PaaS tools.",
+      "intro": "Ship static websites, APIs, and local-first apps on global CDNs, embedded SQL engines, and self-hostable backends with generous free tiers and clean portability."
+    },
+    {
+      "slug": "productivity",
+      "name": "Productivity & Writing",
+      "short_name": "Productivity",
+      "badge": "DOC",
+      "accent": "#60a5fa",
+      "seo_title": "Best Free & Open-Source Writing, Note-Taking & Productivity Tools",
+      "description": "Compare 8 free & open-source Markdown knowledge bases, office suites, modern typesetting engines, diagramming whiteboards, and citation managers.",
+      "intro": "Organize documentation, research libraries, technical manuscripts, and architecture diagrams in plain-text and open-format workspaces you permanently control."
+    }
+  ],
+  "tools": [
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "category": "game-dev",
+      "url": "https://godotengine.org",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "offline": "Yes",
+      "tagline": "Feature-packed, cross-platform 2D & 3D game engine with zero royalties.",
+      "best_for": "2D & 3D indie games using GDScript, C#, or GDExtension",
+      "tags": [
+        "2d",
+        "3d",
+        "gdscript",
+        "csharp",
+        "engine",
+        "cross-platform"
+      ]
+    },
+    {
+      "id": "bevy",
+      "name": "Bevy Engine",
+      "category": "game-dev",
+      "url": "https://bevyengine.org",
+      "license": "MIT / Apache-2.0",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "offline": "Yes",
+      "tagline": "Refreshingly simple data-driven game engine built in Rust around ECS.",
+      "best_for": "High-performance Rust games & modular Entity-Component-System architecture",
+      "tags": [
+        "rust",
+        "ecs",
+        "2d",
+        "3d",
+        "wasm",
+        "engine"
+      ]
+    },
+    {
+      "id": "phaser",
+      "name": "Phaser",
+      "category": "game-dev",
+      "url": "https://phaser.io",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Web"
+      ],
+      "offline": "Yes",
+      "tagline": "Fast, mature HTML5 Canvas and WebGL framework for desktop and mobile browsers.",
+      "best_for": "Instant-play JavaScript & TypeScript browser games",
+      "tags": [
+        "html5",
+        "webgl",
+        "javascript",
+        "typescript",
+        "2d",
+        "browser"
+      ]
+    },
+    {
+      "id": "love2d",
+      "name": "LÖVE (Love2D)",
+      "category": "game-dev",
+      "url": "https://love2d.org",
+      "license": "zlib",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Lightweight, code-first 2D game framework powered by LuaJIT.",
+      "best_for": "Rapid 2D prototyping, game jams & crisp pixel-art projects",
+      "tags": [
+        "lua",
+        "luajit",
+        "2d",
+        "framework",
+        "lightweight",
+        "indie"
+      ]
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "game-dev",
+      "url": "https://www.blender.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Industry-grade 3D creation suite for modeling, sculpting, rigging, PBR & animation.",
+      "best_for": "3D game assets, character animation, shaders & glTF/FBX pipelines",
+      "tags": [
+        "3d",
+        "modeling",
+        "animation",
+        "pbr",
+        "gltf",
+        "sculpting"
+      ]
+    },
+    {
+      "id": "gdevelop",
+      "name": "GDevelop",
+      "category": "game-dev",
+      "url": "https://gdevelop.io",
+      "license": "MIT (Core)",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "offline": "Yes",
+      "tagline": "Visual event-based 2D and 3D game creator with optional JavaScript extensions.",
+      "best_for": "Fast visual prototyping & accessible no-code/low-code game creation",
+      "tags": [
+        "no-code",
+        "visual-scripting",
+        "2d",
+        "3d",
+        "javascript",
+        "html5"
+      ]
+    },
+    {
+      "id": "tiled",
+      "name": "Tiled Map Editor",
+      "category": "game-dev",
+      "url": "https://www.mapeditor.org",
+      "license": "GPLv2",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Flexible level editor supporting orthogonal, isometric, and hexagonal tilemaps.",
+      "best_for": "2D RPG, platformer & strategy level design exported to JSON/TMX",
+      "tags": [
+        "tilemap",
+        "level-editor",
+        "2d",
+        "json",
+        "rpg",
+        "platformer"
+      ]
+    },
+    {
+      "id": "defold",
+      "name": "Defold",
+      "category": "game-dev",
+      "url": "https://defold.com",
+      "license": "Defold License",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "offline": "Yes",
+      "tagline": "Source-available Lua game engine engineered for tiny HTML5 and mobile builds.",
+      "best_for": "Ultra-lightweight WebGL, iOS, Android & console 2D/3D releases",
+      "tags": [
+        "lua",
+        "html5",
+        "mobile",
+        "webgl",
+        "source-available",
+        "engine"
+      ]
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "audio-tools",
+      "url": "https://www.audacityteam.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Ubiquitous cross-platform multitrack audio recorder and waveform editor.",
+      "best_for": "Voiceovers, podcast cleanup, batch SFX trimming & spectral inspection",
+      "tags": [
+        "audio-editor",
+        "recording",
+        "podcast",
+        "sfx",
+        "wav",
+        "vst"
+      ]
+    },
+    {
+      "id": "ardour",
+      "name": "Ardour",
+      "category": "audio-tools",
+      "url": "https://ardour.org",
+      "license": "GPLv2+",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Full-featured digital audio workstation for multitrack recording, MIDI & mixing.",
+      "best_for": "Studio-grade mixing, mastering, film scoring & Linux/desktop DAW workflows",
+      "tags": [
+        "daw",
+        "mixing",
+        "mastering",
+        "midi",
+        "recording",
+        "lv2"
+      ]
+    },
+    {
+      "id": "lmms",
+      "name": "LMMS",
+      "category": "audio-tools",
+      "url": "https://lmms.io",
+      "license": "GPLv2",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Pattern-oriented music production workstation with built-in synths and samplers.",
+      "best_for": "Electronic beatmaking, chiptune loops & indie game soundtrack composition",
+      "tags": [
+        "daw",
+        "beats",
+        "sequencer",
+        "chiptune",
+        "midi",
+        "synthesizer"
+      ]
+    },
+    {
+      "id": "vital",
+      "name": "Vital",
+      "category": "audio-tools",
+      "url": "https://vital.audio",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Spectral-warping wavetable synthesizer with animated real-time modulation feedback.",
+      "best_for": "Modern sound design, synth leads, ambient pads & basses (VST3/AU/LV2)",
+      "tags": [
+        "synth",
+        "wavetable",
+        "vst3",
+        "sound-design",
+        "plugin",
+        "modulation"
+      ]
+    },
+    {
+      "id": "tenacity",
+      "name": "Tenacity",
+      "category": "audio-tools",
+      "url": "https://tenacityaudio.org",
+      "license": "GPLv2+",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Community-driven, privacy-respecting multitrack audio editor forked from Audacity.",
+      "best_for": "Zero-telemetry offline audio recording, slicing & format conversion",
+      "tags": [
+        "audio-editor",
+        "privacy",
+        "offline",
+        "recording",
+        "sfx",
+        "open-source"
+      ]
+    },
+    {
+      "id": "surge-xt",
+      "name": "Surge XT",
+      "category": "audio-tools",
+      "url": "https://surge-synthesizer.github.io",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Deep hybrid synthesizer featuring 12 oscillator algorithms, MPE & rich FX racks.",
+      "best_for": "Complex procedural sound design, cinematic textures & microtonal music",
+      "tags": [
+        "synth",
+        "hybrid",
+        "mpe",
+        "vst3",
+        "clap",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "musescore",
+      "name": "MuseScore Studio",
+      "category": "audio-tools",
+      "url": "https://musescore.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Professional music notation & engraving app with expressive orchestral playback.",
+      "best_for": "Sheet music engraving, orchestral mockups & MusicXML/MIDI composition",
+      "tags": [
+        "notation",
+        "sheet-music",
+        "orchestral",
+        "midi",
+        "musicxml",
+        "composition"
+      ]
+    },
+    {
+      "id": "cardinal",
+      "name": "Cardinal",
+      "category": "audio-tools",
+      "url": "https://github.com/DISTRHO/Cardinal",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Self-contained open-source Eurorack modular synthesizer plugin and standalone rack.",
+      "best_for": "Generative modular patches, experimental Foley & CV-driven ambient rigs",
+      "tags": [
+        "modular",
+        "eurorack",
+        "synth",
+        "generative",
+        "vst3",
+        "clap"
+      ]
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "category": "graphics-3d",
+      "url": "https://www.gimp.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Extensible raster image editor for photo retouching, compositing & texture work.",
+      "best_for": "Layer-based image manipulation, batch scripting & game sprite editing",
+      "tags": [
+        "raster",
+        "photo-editing",
+        "textures",
+        "sprites",
+        "layers",
+        "plugins"
+      ]
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "category": "graphics-3d",
+      "url": "https://inkscape.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Native-SVG vector graphics editor for scalable icons, logos, diagrams & print art.",
+      "best_for": "Precision Bézier vector design, SVG icons & print-ready typography",
+      "tags": [
+        "vector",
+        "svg",
+        "logo-design",
+        "icons",
+        "illustration",
+        "print"
+      ]
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "category": "graphics-3d",
+      "url": "https://krita.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "offline": "Yes",
+      "tagline": "Artist-built digital painting studio with brush engines, wrap-around & 2D animation.",
+      "best_for": "Concept art, comics, seamless game textures & frame-by-frame animation",
+      "tags": [
+        "painting",
+        "illustration",
+        "2d-animation",
+        "brushes",
+        "textures",
+        "comics"
+      ]
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "category": "graphics-3d",
+      "url": "https://penpot.app",
+      "license": "MPL-2.0",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Web",
+        "Self-Hosted"
+      ],
+      "offline": "Self-Host",
+      "tagline": "Open-standards collaborative UI/UX design & prototyping platform built on SVG and CSS.",
+      "best_for": "Design systems, CSS Grid/Flexbox prototypes & developer handoff",
+      "tags": [
+        "ui",
+        "ux",
+        "prototyping",
+        "svg",
+        "css",
+        "design-systems"
+      ]
+    },
+    {
+      "id": "darktable",
+      "name": "Darktable",
+      "category": "graphics-3d",
+      "url": "https://www.darktable.org",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Non-destructive RAW photography workflow app and virtual lighttable/darkroom.",
+      "best_for": "Scene-referred RAW color grading, lens correction & photo catalog management",
+      "tags": [
+        "raw",
+        "photography",
+        "color-grading",
+        "lighttable",
+        "non-destructive"
+      ]
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "category": "graphics-3d",
+      "url": "https://www.photopea.com",
+      "license": "Free Ad-Supported Web",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Web"
+      ],
+      "offline": "Partial",
+      "tagline": "Zero-install browser raster and vector editor supporting PSD, XCF, Sketch & XD files.",
+      "best_for": "Instant PSD mockup editing, smart objects & quick browser graphic fixes",
+      "tags": [
+        "psd",
+        "browser",
+        "raster",
+        "vector",
+        "mockups",
+        "web-app"
+      ]
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "category": "graphics-3d",
+      "url": "https://www.freecad.org",
+      "license": "LGPLv2+",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Parametric 3D CAD modeler for mechanical assemblies, hardware & 3D printing.",
+      "best_for": "Precision engineering parts, STL/STEP exports & Python-scripted CAD",
+      "tags": [
+        "cad",
+        "3d-printing",
+        "parametric",
+        "step",
+        "stl",
+        "engineering"
+      ]
+    },
+    {
+      "id": "rawtherapee",
+      "name": "RawTherapee",
+      "category": "graphics-3d",
+      "url": "https://www.rawtherapee.com",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "High-precision cross-platform RAW photo processor with HaldCLUT film simulations.",
+      "best_for": "Fine-grained demosaicing, noise reduction & batch RAW image exports",
+      "tags": [
+        "raw",
+        "photography",
+        "lut",
+        "demosaicing",
+        "batch-processing"
+      ]
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "local-ai",
+      "url": "https://ollama.com",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Simple CLI and local server for pulling and running open-weights LLMs offline.",
+      "best_for": "One-command local LLMs & drop-in OpenAI-compatible local REST API",
+      "tags": [
+        "llm",
+        "local-ai",
+        "api",
+        "cli",
+        "gguf",
+        "offline"
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "category": "local-ai",
+      "url": "https://github.com/comfyanonymous/ComfyUI",
+      "license": "GPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Modular node-graph engine for reproducible local diffusion image, audio & video pipelines.",
+      "best_for": "Memory-efficient custom Stable Diffusion, Flux & ControlNet node workflows",
+      "tags": [
+        "diffusion",
+        "node-graph",
+        "image-gen",
+        "flux",
+        "controlnet",
+        "workflows"
+      ]
+    },
+    {
+      "id": "automatic1111",
+      "name": "Stable Diffusion WebUI (A1111)",
+      "category": "local-ai",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "license": "AGPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Widely adopted Gradio web interface for local Stable Diffusion generation and inpainting.",
+      "best_for": "Classic txt2img, img2img, inpainting & community extension plugins",
+      "tags": [
+        "stable-diffusion",
+        "gradio",
+        "inpainting",
+        "extensions",
+        "image-gen"
+      ]
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "Whisper.cpp",
+      "category": "local-ai",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Dependency-free C/C++ port of OpenAI Whisper for ultra-fast offline transcription.",
+      "best_for": "Local audio-to-text, SRT/VTT captions & low-RAM CPU or GPU speech recognition",
+      "tags": [
+        "speech-to-text",
+        "transcription",
+        "subtitles",
+        "cpp",
+        "ggml",
+        "offline"
+      ]
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "category": "local-ai",
+      "url": "https://lmstudio.ai",
+      "license": "Free Personal & Work",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Polished desktop app for discovering, quantizing, chatting & serving GGUF/MLX models.",
+      "best_for": "Zero-CLI local LLM chat, document context & local OpenAI-compatible server",
+      "tags": [
+        "llm",
+        "desktop-gui",
+        "gguf",
+        "mlx",
+        "chat",
+        "local-server"
+      ]
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "category": "local-ai",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "High-efficiency C/C++ LLM inference engine supporting CPU, CUDA, Vulkan & Apple Metal.",
+      "best_for": "Quantized GGUF inference, embedded AI tools & maximum hardware portability",
+      "tags": [
+        "llm",
+        "cpp",
+        "gguf",
+        "cuda",
+        "vulkan",
+        "metal"
+      ]
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "category": "local-ai",
+      "url": "https://openwebui.com",
+      "license": "Open WebUI License",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Web",
+        "Self-Hosted"
+      ],
+      "offline": "Yes",
+      "tagline": "Extensible self-hosted web chat interface for Ollama and OpenAI-compatible local models.",
+      "best_for": "Multi-model chat UI, local document RAG & private team AI workspaces",
+      "tags": [
+        "chat-ui",
+        "ollama",
+        "rag",
+        "docker",
+        "self-hosted",
+        "llm"
+      ]
+    },
+    {
+      "id": "koboldcpp",
+      "name": "KoboldCpp",
+      "category": "local-ai",
+      "url": "https://github.com/LostRuins/koboldcpp",
+      "license": "AGPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Single-executable local AI runner for text generation, story writing & multimodal APIs.",
+      "best_for": "Zero-install portable GGUF inference, creative fiction & lightweight web UI",
+      "tags": [
+        "llm",
+        "portable",
+        "gguf",
+        "writing",
+        "api",
+        "single-binary"
+      ]
+    },
+    {
+      "id": "cloudflare-pages",
+      "name": "Cloudflare Pages",
+      "category": "free-hosting",
+      "url": "https://pages.cloudflare.com",
+      "license": "Free Cloud Tier",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Web",
+        "Edge CDN"
+      ],
+      "offline": "No",
+      "tagline": "Global Jamstack & static site host with unlimited bandwidth, free HTTPS & drag-and-drop deploys.",
+      "best_for": "High-traffic static sites, documentation & edge Workers functions at $0/mo",
+      "tags": [
+        "static-hosting",
+        "cdn",
+        "edge",
+        "https",
+        "jamstack",
+        "serverless"
+      ]
+    },
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages",
+      "category": "free-hosting",
+      "url": "https://pages.github.com",
+      "license": "Free Cloud Tier",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Web",
+        "Git"
+      ],
+      "offline": "No",
+      "tagline": "Zero-cost static website hosting published directly from public GitHub repositories.",
+      "best_for": "Open-source project docs, portfolios & automated GitHub Actions builds",
+      "tags": [
+        "static-hosting",
+        "git",
+        "github-actions",
+        "docs",
+        "custom-domain"
+      ]
+    },
+    {
+      "id": "netlify-free",
+      "name": "Netlify Free",
+      "category": "free-hosting",
+      "url": "https://www.netlify.com",
+      "license": "Free Starter Tier",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Web",
+        "Edge CDN"
+      ],
+      "offline": "No",
+      "tagline": "Developer-friendly static hosting with atomic deploys, PR previews & built-in forms.",
+      "best_for": "Instant branch deploy previews, static web utilities & serverless functions",
+      "tags": [
+        "static-hosting",
+        "deploy-previews",
+        "forms",
+        "cdn",
+        "jamstack"
+      ]
+    },
+    {
+      "id": "supabase-free",
+      "name": "Supabase Free",
+      "category": "free-hosting",
+      "url": "https://supabase.com",
+      "license": "Apache-2.0 / Free Cloud",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Web",
+        "Self-Hosted"
+      ],
+      "offline": "Self-Host",
+      "tagline": "Open-source Postgres developer platform with Auth, instant REST APIs, Realtime & Storage.",
+      "best_for": "Full-stack indie apps needing Postgres + authentication without boilerplate",
+      "tags": [
+        "postgres",
+        "auth",
+        "database",
+        "baas",
+        "realtime",
+        "self-hosted"
+      ]
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "category": "free-hosting",
+      "url": "https://www.sqlite.org",
+      "license": "Public Domain",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Battle-tested, zero-configuration single-file relational SQL database library.",
+      "best_for": "Embedded desktop/mobile storage, local-first apps & fast read-heavy web services",
+      "tags": [
+        "sql",
+        "database",
+        "embedded",
+        "local-first",
+        "public-domain",
+        "zero-config"
+      ]
+    },
+    {
+      "id": "pocketbase",
+      "name": "PocketBase",
+      "category": "free-hosting",
+      "url": "https://pocketbase.io",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Open-source backend in one Go binary combining embedded SQLite, realtime API & admin UI.",
+      "best_for": "Lean indie SaaS backends, prototypes & self-hosted apps with minimal RAM",
+      "tags": [
+        "backend",
+        "go",
+        "sqlite",
+        "realtime",
+        "auth",
+        "single-binary"
+      ]
+    },
+    {
+      "id": "coolify",
+      "name": "Coolify",
+      "category": "free-hosting",
+      "url": "https://coolify.io",
+      "license": "Apache-2.0",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Linux",
+        "Self-Hosted"
+      ],
+      "offline": "Self-Host",
+      "tagline": "Self-hostable PaaS control plane for deploying static sites, containers & databases via Git.",
+      "best_for": "Running your own Heroku/Netlify-style deployment pipeline on any Linux server",
+      "tags": [
+        "paas",
+        "docker",
+        "self-hosted",
+        "devops",
+        "git-deploy",
+        "ssl"
+      ]
+    },
+    {
+      "id": "render-free",
+      "name": "Render Free",
+      "category": "free-hosting",
+      "url": "https://render.com",
+      "license": "Free Cloud Tier",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Web",
+        "Cloud"
+      ],
+      "offline": "No",
+      "tagline": "Unified cloud host offering free global static sites and starter web services from Git.",
+      "best_for": "Simple static deployments & hobby Python/Node API demos with automatic TLS",
+      "tags": [
+        "static-hosting",
+        "cloud",
+        "git-deploy",
+        "tls",
+        "web-services"
+      ]
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "productivity",
+      "url": "https://obsidian.md",
+      "license": "Free Personal & Commercial",
+      "pricing_tier": "Free Tier",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Private, local-first Markdown knowledge base with wikilinks, graph view & Canvas.",
+      "best_for": "Personal wikis, game design docs & long-term notes stored as plain .md files",
+      "tags": [
+        "markdown",
+        "notes",
+        "pkm",
+        "local-first",
+        "graph",
+        "plugins"
+      ]
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "category": "productivity",
+      "url": "https://logseq.com",
+      "license": "AGPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Open-source, local-first outliner and knowledge graph built on Markdown & Org-mode.",
+      "best_for": "Daily journals, bidirectional block references, PDF highlights & spaced repetition",
+      "tags": [
+        "outliner",
+        "markdown",
+        "org-mode",
+        "pkm",
+        "local-first",
+        "flashcards"
+      ]
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "category": "productivity",
+      "url": "https://www.libreoffice.org",
+      "license": "MPL-2.0",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "offline": "Yes",
+      "tagline": "Complete offline office suite with Writer, Calc, Impress, Draw & clean PDF export.",
+      "best_for": "Documents, financial spreadsheets, slide decks & DOCX/XLSX compatibility",
+      "tags": [
+        "office",
+        "spreadsheets",
+        "documents",
+        "presentations",
+        "pdf",
+        "offline"
+      ]
+    },
+    {
+      "id": "typst",
+      "name": "Typst",
+      "category": "productivity",
+      "url": "https://typst.app",
+      "license": "Apache-2.0",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "offline": "Yes",
+      "tagline": "Modern markup-based typesetting system compiling publication-grade PDFs in milliseconds.",
+      "best_for": "Technical documentation, ebooks, academic papers & clean resumes without LaTeX friction",
+      "tags": [
+        "typesetting",
+        "pdf",
+        "latex-alternative",
+        "rust",
+        "publishing",
+        "writing"
+      ]
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "productivity",
+      "url": "https://excalidraw.com",
+      "license": "MIT",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Web",
+        "Self-Hosted"
+      ],
+      "offline": "Yes",
+      "tagline": "Virtual collaborative whiteboard for sketching crisp hand-drawn style diagrams.",
+      "best_for": "System architecture diagrams, wireframes & quick visual brainstorming",
+      "tags": [
+        "whiteboard",
+        "diagrams",
+        "wireframes",
+        "svg",
+        "collaboration",
+        "sketch"
+      ]
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "category": "productivity",
+      "url": "https://www.zotero.org",
+      "license": "AGPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Research assistant for collecting sources, annotating PDFs & formatting citations.",
+      "best_for": "Academic papers, technical research libraries & BibTeX/CSL bibliographies",
+      "tags": [
+        "research",
+        "citations",
+        "bibtex",
+        "pdf",
+        "bibliography",
+        "academic"
+      ]
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "category": "productivity",
+      "url": "https://joplinapp.org",
+      "license": "AGPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "End-to-end encrypted Markdown note-taking and to-do app with flexible cloud sync.",
+      "best_for": "Encrypted notebooks, web clipping & syncing across desktop and mobile",
+      "tags": [
+        "notes",
+        "markdown",
+        "encrypted",
+        "sync",
+        "web-clipper",
+        "todo"
+      ]
+    },
+    {
+      "id": "appflowy",
+      "name": "AppFlowy",
+      "category": "productivity",
+      "url": "https://www.appflowy.io",
+      "license": "AGPLv3",
+      "pricing_tier": "100% Open Source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "offline": "Yes",
+      "tagline": "Open-source local-first workspace combining wikis, databases, grids & kanban boards.",
+      "best_for": "Project planning, structured tables & self-owned Notion-style workspaces",
+      "tags": [
+        "workspace",
+        "kanban",
+        "databases",
+        "wiki",
+        "local-first",
+        "flutter"
+      ]
+    }
+  ]
+}
