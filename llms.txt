@@ -1,0 +1,12 @@
+# IndieStack Directory (ObsidianGrid)
+> Curated searchable directory of 48 free & open-source tools across 6 categories for indie game developers, audio creators, 3D artists, local AI builders, and solo developers. Zero signups, zero tracking.
+
+## Category Pages
+- [All 48 Tools Searchable Index](https://obsidiangrid.github.io/indiestack-directory/): Interactive client-side filter & comparison table.
+- [Game Dev Engines & Frameworks](https://obsidiangrid.github.io/indiestack-directory/categories/game-dev.html): 8 genuine free & open-source game engines and 2D/3D frameworks.
+- [Audio & Music Production](https://obsidiangrid.github.io/indiestack-directory/categories/audio-tools.html): 8 open-source DAWs, synthesizers, and sound editors.
+- [Graphics, 3D & UI Design](https://obsidiangrid.github.io/indiestack-directory/categories/graphics-3d.html): 8 free raster, vector, CAD, and UI tools.
+- [Local AI & Creative ML](https://obsidiangrid.github.io/indiestack-directory/categories/local-ai.html): 8 tools for running local LLMs, diffusion workflows, and offline speech-to-text.
+- [Free Static Hosting & Dev Infra](https://obsidiangrid.github.io/indiestack-directory/categories/free-hosting.html): 8 free-tier hosting platforms, embedded SQL engines, and dev infra.
+- [Productivity & Writing](https://obsidiangrid.github.io/indiestack-directory/categories/productivity.html): 8 Markdown knowledge bases, typesetting engines, and diagramming whiteboards.
+- [Open JSON Catalog](https://obsidiangrid.github.io/indiestack-directory/tools.json): Machine-readable JSON dataset of all 48 curated tools.
