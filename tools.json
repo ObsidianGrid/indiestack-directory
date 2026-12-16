@@ -1,6 +1,6 @@
 {
   "directory": "IndieStack Directory",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "ai_assisted_curation_disclosure": "Compiled via an AI-assisted static directory builder. Verify upstream licenses on official project sites.",
   "category_count": 6,
   "tool_count": 48,
@@ -540,7 +540,7 @@
       ],
       "offline": "Self-Host",
       "tagline": "Open-standards collaborative UI/UX design & prototyping platform built on SVG and CSS.",
-      "best_for": "Design systems, CSS Grid/Flexbox prototypes & developer handoff",
+      "best_for": "Design systems, CSS Grid/Flex layout prototypes & developer handoff",
       "tags": [
         "ui",
         "ux",
